@@ -1,0 +1,27 @@
+<%
+// Acordeones de Innovación y divulgación. Datos: proyectos/proyectos.yml; la `categoria` decide el apartado.
+// Lo que tiene `estado: Activo` no se repite aquí: sale arriba, en «En marcha» (innovacion-marcha.ejs).
+const slug = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+const pro = (c) => items.filter(i => i.categoria === c && i.estado !== 'Activo').sort((a, b) => Number(b.orden) - Number(a.orden));
+const bloques = [
+  { id: 'eventos', title: 'Concursos, ferias y jornadas', abierto: true, xs: pro('Divulgación') },
+  { id: 'innovacion', title: 'Proyectos de innovación docente', xs: pro('Innovación docente'),
+    nota: 'Algunos de estos proyectos dieron lugar a publicaciones: están en la línea «Educación, innovación y espacios educativos» de <a href="../investigacion/index.html#linea-educacion">Investigación</a>.' },
+  { id: 'materiales', title: 'Materiales formativos en abierto', xs: pro('Materiales formativos'),
+    intro: 'Prodigital, IASAC y Simustat forman parte de <a href="https://unidigital.umh.es/">Unidigital UMH</a>, la parte de la UMH del Plan UniDigital: el programa nacional, con fondos europeos de recuperación, para modernizar y digitalizar la universidad pública.' }
+];
+%>
+<% for (const b of bloques) { if (!b.xs.length) continue; %>
+<details class="acordeon proyectos" id="<%= b.id %>"<%= b.abierto ? ' open' : '' %>>
+<summary><%= b.title %></summary>
+<% if (b.intro) { %><p><%= b.intro %></p><% } %>
+<% for (const item of b.xs) { %>
+<div class="asig" id="pro-<%= slug(item.title) %>">
+<p><span class="anio"><%= item.anios %></span> <strong><% if (item.path) { %><a href="<%- item.path %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></strong>. <%= item.description %></p>
+<% if (item.detalle && item.detalle.length) { %><ul class="detalle"><% for (const d of item.detalle) { %><li><%= d %></li><% } %></ul><% } %>
+<% if (item.papel || item.financiacion || item.mas) { %><p class="pie"><%= [item.papel, item.financiacion, item.mas ? `<a href="${item.mas}">${item.mas_texto || 'Más información'}</a>` : '', item.mas2 ? `<a href="${item.mas2}">${item.mas2_texto || 'Más información'}</a>` : '', item.mas3 ? `<a href="${item.mas3}">${item.mas3_texto || 'Más información'}</a>` : ''].filter(Boolean).join(' · ') %></p><% } %>
+</div>
+<% } %>
+<% if (b.nota) { %><p><%= b.nota %></p><% } %>
+</details>
+<% } %>

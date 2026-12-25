@@ -1,6 +1,6 @@
 # Docencia. Una entrada por asignatura, curso o trabajo dirigido. De aquí salen las tarjetas de
-# «Asignaturas que imparto», la línea temporal y las listas de los acordeones de docencia/index.qmd.
-# (El acordeón «Innovación docente y proyectos formativos» sale de proyectos/proyectos.yml.)
+# «Este curso», la lista de cursos y formación, la línea temporal y los acordeones de docencia/index.qmd.
+# (Los proyectos de innovación y los materiales formativos no son docencia: están en innovacion/index.qmd.)
 # Grado, licenciaturas y másteres de la UMH: confirmados por Asun a partir del CVN de docencia (nov. 2026).
 # Los TFG y TFM dirigidos NO van aquí: salen de docencia/trabajos.yml, que genera scripts/trabajos_desde_excel.py
 # a partir de fuentes/TFG_TFM_dirigidos.xlsx. Las tesis dirigidas están en investigacion/investigacion.yml.
@@ -8,6 +8,8 @@
 # Campos:
 #   title      nombre de la asignatura o curso (o título del trabajo dirigido)
 #   bloque     grado | licenciatura | postgrado | continua | profesorado
+#   temas      (postgrado, continua y profesorado) lista: datos | comunicacion | metodologia. Decide con qué botones
+#              sale en «Cursos y formación». Puede llevar más de uno
 #   desde      año de inicio (número)
 #   hasta      año final (número). Sin `hasta` = se sigue impartiendo: sale destacada y con la etiqueta «En curso»
 #   anios      (opcional) texto de años si no vale el automático «desde–hasta»
@@ -15,7 +17,7 @@
 #   enlaces    (opcional) lista de {texto, url}. Enlaces internos con ruta desde la raíz: /blog/posts/.../index.html
 #   corto      (opcional) nombre abreviado para la barra de la línea temporal
 #   id         (opcional) ancla fija, si otra página enlaza a esta entrada
-#   tarjeta    (opcional) true = sale además como tarjeta en «Asignaturas que imparto». No la marca como actual.
+#   tarjeta    (opcional) true = sale además como tarjeta en «Este curso». No la marca como actual.
 #              La tarjeta pone arriba la titulación (el `detalle` hasta el primer punto) y debajo el resto.
 #              `path` (enlace del título) es opcional: sin él se usa el primer enlace
 #   ediciones  (opcional) lista de {anio, programa, universidad} para cursos con varias ediciones
@@ -194,6 +196,7 @@
 
 - title: "Tecnologías de la Información en Auditoría"
   bloque: postgrado
+  temas: [comunicacion]
   desde: 2018
   tarjeta: true
   corto: "TI en Auditoría"
@@ -203,6 +206,7 @@
 
 - title: "Estadística en Investigación Experimental y Clínica"
   bloque: postgrado
+  temas: [datos]
   desde: 2015
   tarjeta: true
   corto: "Estadística en Investigación Experimental"
@@ -211,6 +215,7 @@
 - title: "Técnicas de Comunicación y Herramientas Web en Investigación"
   id: comunicacion-web
   bloque: postgrado
+  temas: [comunicacion]
   desde: 2013
   tarjeta: true
   corto: "Comunicación y herramientas web"
@@ -220,6 +225,7 @@
 
 - title: "Tecnologías de la Información y Comunicación Aplicadas a Docencia y Aprendizaje"
   bloque: postgrado
+  temas: [metodologia, comunicacion]
   desde: 2011
   hasta: 2020
   corto: "TICs para la docencia y el aprendizaje"
@@ -229,31 +235,19 @@
     - {texto: "libro", url: "https://editorial.umh.es/2019/12/16/tics-para-la-docencia-y-el-aprendizaje/"}
     - {texto: "vídeos", url: "https://www.youtube.com/playlist?list=PLClKgnzRFYe5hwY17dxjRB_pJAeG4SqUF"}
 
-- title: "La Investigación e Innovación Educativa y la Gestión del Cambio"
+- title: "Practicum I y II"
   bloque: postgrado
+  temas: [metodologia]
   desde: 2010
   hasta: 2020
-  corto: "Investigación e Innovación Educativa"
-  detalle: "Máster Universitario en Formación del Profesorado de ESO, Bachillerato, FP y Enseñanza de Idiomas. Coordinación de seminarios"
-
-- title: "Trabajo Fin de Máster"
-  bloque: postgrado
-  desde: 2010
-  hasta: 2020
-  corto: "TFM (Máster de Profesorado)"
-  detalle: "Máster Universitario en Formación del Profesorado de ESO, Bachillerato, FP y Enseñanza de Idiomas. Tutorización de trabajos"
-
-- title: "Practicum I"
-  bloque: postgrado
-  desde: 2010
-  hasta: 2020
-  corto: "Practicum I (Máster de Profesorado)"
-  detalle: "Máster Universitario en Formación del Profesorado de ESO, Bachillerato, FP y Enseñanza de Idiomas"
+  corto: "Practicum (Máster de Profesorado)"
+  detalle: "Máster Universitario en Formación del Profesorado de ESO, Bachillerato, FP y Enseñanza de Idiomas. Tutorización de prácticas"
 
 # =================== Postgrado: cursos de doctorado en otras universidades ===================
 - title: "Comunicación científica"
   id: comunicacion-cientifica
   bloque: postgrado
+  temas: [comunicacion]
   desde: 2023
   detalle: "Programas de doctorado espejo UMH-UASD (República Dominicana) y UMH-O&M (República Dominicana). 16 h por edición"
   enlaces:
@@ -269,6 +263,7 @@
 
 - title: "Modelización Estadística Avanzada"
   bloque: postgrado
+  temas: [datos]
   desde: 2025
   corto: "Modelización Avanzada"
   detalle: "Programa de doctorado espejo UMH-O&M (República Dominicana). Doctorado en IA aplicada a la Productividad Empresarial, 16 h"
@@ -278,6 +273,7 @@
 
 - title: "Diseño de Experimentos y Análisis Estadístico en Algoritmos con Python"
   bloque: postgrado
+  temas: [datos]
   desde: 2026
   corto: "DoE con Python"
   detalle: "Programa de Doctorado en Tecnologías Informáticas, Universidad de Castilla-La Mancha. 10 h, en línea; cursos 2025-26 y 2026-27"
@@ -287,6 +283,7 @@
 
 - title: "Una primera aproximación a la Estadística Bayesiana"
   bloque: postgrado
+  temas: [datos]
   desde: 2022
   hasta: 2022
   corto: "Estadística Bayesiana"
@@ -295,17 +292,9 @@
     - {texto: "materiales y grabaciones", url: "/recursos/bayesiana/index.html"}
 
 # =================== Formación continua ===================
-- title: "Cursos abiertos Unidigital-Prodigital"
-  bloque: continua
-  desde: 2021
-  hasta: 2022
-  corto: "Prodigital"
-  detalle: "Proyecto Prodigital, Unidigital UMH. Siete cursos (37 módulos, 18,5 h) para la competencia digital de la ciudadanía (DigComp) y la competencia digital docente (DigCompEdu)"
-  enlaces:
-    - {texto: "cursos y recursos", url: "/blog/posts/2026-11-07-cursos-unidigital-prodigital/index.html"}
-
 - title: "Programa formativo IA4legos"
   bloque: continua
+  temas: [datos]
   desde: 2023
   hasta: 2025
   corto: "IA4legos"
@@ -319,62 +308,94 @@
     - {anio: 2025, title: "Machine Learning para Clasificación con Python", horas: "15 h"}
     - {anio: 2024, title: "Python Machine Learning", horas: "30 h"}
 
+- title: "Innovación tecnológica en la gestión"
+  bloque: continua
+  temas: [comunicacion]
+  desde: 2016
+  hasta: 2016
+  corto: "Innovación tecnológica en la gestión"
+  detalle: "Plan de Formación del personal de administración y servicios, UMH. Módulo 1, 20 h"
+
+- title: "Recursos web para la administración: Google Apps"
+  bloque: continua
+  temas: [comunicacion]
+  desde: 2011
+  hasta: 2011
+  corto: "Google Apps para la administración"
+  detalle: "Plan de Formación del personal de administración y servicios, UMH. 15 h"
+
 # =================== Formación del profesorado ===================
 - title: "Integrando IA generativa y estadística en proyectos de investigación multidisciplinar"
   bloque: profesorado
+  temas: [datos]
   desde: 2026
   hasta: 2026
   corto: "IA generativa y estadística"
-  detalle: "CEFIRE de Gandía. Abril de 2026; vinculado al concurso Va de Dades!"
+  detalle: "CEFIRE de Gandía. 30 h, a distancia, de abril a junio de 2026; vinculado al concurso Va de Dades!"
   enlaces:
     - {texto: "web del curso", url: "https://sites.google.com/umh.es/iaestadisticavadedades/inicio"}
 
 - title: "Metodologías activas con aula invertida y gamificación"
   bloque: profesorado
+  temas: [metodologia]
   desde: 2022
   corto: "Metodologías activas (TECHEDU)"
-  detalle: "Programa TECHEDU-UMH. 10 h, edición anual"
+  detalle: "Programa TECHEDU-UMH, para profesorado universitario. 10 h por edición; cinco ediciones, de 2022 a 2026"
 
 - title: "Estrategias activas para la educación en ODS: gamificación y escape rooms"
   bloque: profesorado
+  temas: [metodologia]
   desde: 2021
   hasta: 2021
   corto: "Educación en ODS"
-  detalle: "Formación del profesorado universitario, UMH. 20 h, con Manuel Quesada; financiado por el Programa de Cooperación Universitaria al Desarrollo 2019"
+  detalle: "Formación del profesorado universitario, UMH. 20 h, repartidas con Manuel Quesada; financiado por el Programa de Cooperación Universitaria al Desarrollo 2019"
   enlaces:
     - {texto: "web del curso", url: "https://sites.google.com/umh.es/gamificacion/"}
     - {texto: "entrada del blog", url: "/blog/posts/2021-03-20-estrategias-activas-para-la-educacion-en-ods-gamificacion-y-escape-roo/index.html"}
 
 - title: "Crea tu videocurso"
   bloque: profesorado
+  temas: [comunicacion]
   desde: 2018
   hasta: 2018
-  detalle: "Cefire Elche. 20 h"
+  detalle: "CEFIRE de Elche. 20 h"
 
 - title: "Recursos web para la coordinación en orientación en IES de Elche: la web OrientaElx"
   bloque: profesorado
+  temas: [comunicacion]
   desde: 2018
   hasta: 2018
   corto: "OrientaElx"
-  detalle: "Cefire Elche. 4 h"
+  detalle: "CEFIRE de Elche. 4 h"
+
+- title: "Optimización del diseño experimental"
+  bloque: profesorado
+  temas: [datos]
+  desde: 2017
+  hasta: 2017
+  corto: "Diseño experimental"
+  detalle: "Programa de Innovación Docente y Excelencia Educativa, UMH. Taller de 6 h"
 
 - title: "Aprendizaje móvil"
   bloque: profesorado
+  temas: [comunicacion, metodologia]
   desde: 2016
   hasta: 2016
-  detalle: "Cefire. 20 h"
+  detalle: "CEFIRE de Orihuela. 20 h"
   enlaces:
     - {texto: "recopilatorio", url: "https://www.symbaloo.com/mix/mobilelearning7"}
 
 - title: "Recursos y herramientas web para orientación educativa"
   bloque: profesorado
+  temas: [comunicacion]
   desde: 2016
   hasta: 2016
   corto: "Herramientas web para orientación"
-  detalle: "Cefire. 6 h"
+  detalle: "CEFIRE de Alicante. 6 h, en un seminario para departamentos de orientación"
 
 - title: "La planificación de la enseñanza universitaria"
   bloque: profesorado
+  temas: [metodologia]
   desde: 2014
   hasta: 2014
   corto: "Planificación de la enseñanza"
@@ -382,6 +403,7 @@
 
 - title: "Recursos web para la docencia"
   bloque: profesorado
+  temas: [comunicacion, metodologia]
   desde: 2012
   hasta: 2013
   corto: "Recursos web para la docencia"
@@ -389,13 +411,15 @@
 
 - title: "Recursos web para semipresencialidad"
   bloque: profesorado
+  temas: [comunicacion, metodologia]
   desde: 2012
-  hasta: 2013
+  hasta: 2012
   corto: "Semipresencialidad"
-  detalle: "Formación del profesorado, UMH. 15 h"
+  detalle: "Formación del profesorado, UMH. 4 h"
 
 - title: "Sacar el máximo provecho a tus datos: la Estadística Bayesiana"
   bloque: profesorado
+  temas: [datos]
   desde: 2006
   hasta: 2006
   corto: "Estadística Bayesiana (PDI)"
@@ -403,17 +427,19 @@
   enlaces:
     - {texto: "descripción y diapositivas", url: "/recursos/bayes-pdi-2006/index.html"}
 
-- title: "Dirección académica"
+- title: "Dirección académica del Experto Universitario en Innovación Tecnológica en Educación"
   bloque: profesorado
+  temas: [metodologia]
   desde: 2014
   hasta: 2017
   corto: "Dirección del Experto en Innovación Tecnológica"
-  detalle: "Experto Universitario en Innovación Tecnológica en Educación, formación del profesorado de la UMH"
+  detalle: "Título propio de la UMH para la formación del profesorado"
   enlaces:
     - {texto: "web del título", url: "https://iteumh.umh.es/presentacion/"}
 
 - title: "Recursos web de información"
   bloque: profesorado
+  temas: [comunicacion]
   desde: 2014
   hasta: 2017
   corto: "Recursos web de información"

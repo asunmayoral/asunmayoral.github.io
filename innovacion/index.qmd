@@ -1,0 +1,50 @@
+---
+title: "Innovación y divulgación"
+aliases:
+  - /divulgacion/
+description: "Lo que organizo o pruebo fuera de mis clases: concursos, ferias y jornadas, proyectos de innovación docente y materiales en abierto."
+listing:
+  - id: inno-marcha
+    contents: ../proyectos/proyectos.yml
+    template: ../_templates/innovacion-marcha.ejs
+    page-size: 500
+  - id: inno-bloques
+    contents: ../proyectos/proyectos.yml
+    template: ../_templates/innovacion-bloques.ejs
+    page-size: 500
+  - id: inno-blog
+    contents: "../blog/posts/*/index.qmd"
+    template: ../_templates/innovacion-blog.ejs
+    sort: "date desc"
+    date-format: "D MMM YYYY"
+    page-size: 500
+---
+
+::: {.frase .frase-entrada}
+Ya no quiero innovar. Solo mejorar, con retos día a día y entusiasmo siempre.
+:::
+
+Entre 2007 y 2019 trabajé en innovación como vicerrectora adjunta, vinculada a distintos vicerrectorados de la UMH. Varias de las iniciativas de esta página nacieron en esa etapa, y todas son trabajo de equipo.
+
+## En marcha
+
+::: {#inno-marcha}
+:::
+
+## Lo que hemos hecho
+
+Pulsa en cada apartado para desplegarlo.
+
+::: {#inno-bloques}
+:::
+
+Los cursos de comunicación científica, herramientas web y metodologías activas que imparto son docencia y están en [Docencia](../docencia/index.qmd#tema-comunicacion). Los materiales para usar en clase, en [Recursos](../recursos/index.qmd).
+
+::: {.blog-caja}
+## En el blog
+
+[Todas las entradas](../blog/index.qmd){.blog-caja-mas}
+
+::: {#inno-blog}
+:::
+:::

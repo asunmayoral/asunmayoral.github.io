@@ -1,0 +1,13 @@
+<%
+// «En marcha» de Innovación y divulgación: proyectos con `estado: Activo` que no son de investigación.
+const slug = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+const sel = items.filter(i => i.estado === 'Activo' && ['Divulgación', 'Innovación docente', 'Materiales formativos'].includes(i.categoria)).sort((a, b) => Number(b.orden) - Number(a.orden));
+%>
+<% for (const i of sel) { %>
+<article class="tarjeta proyecto en-marcha" id="pro-<%= slug(i.title) %>">
+<span class="estado"><%= i.anios %><% if (i.papel) { %> · <%= i.papel %><% } %></span>
+<h3><% if (i.path) { %><a href="<%- i.path %>"><%= i.title %></a><% } else { %><%= i.title %><% } %></h3>
+<p class="desc"><%= i.description %></p>
+<% const en = [i.path ? `<a href="${i.path}">Web del proyecto</a>` : '', i.mas ? `<a href="${i.mas}">${i.mas_texto || 'Más información'}</a>` : '', i.mas2 ? `<a href="${i.mas2}">${i.mas2_texto || 'Más información'}</a>` : ''].filter(Boolean); if (en.length) { %><p><%= en.join(' · ') %></p><% } %>
+</article>
+<% } %>

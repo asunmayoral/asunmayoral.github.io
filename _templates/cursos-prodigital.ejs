@@ -3,7 +3,7 @@
 <summary><span class="curso-tit"><%= c.title %><span class="curso-meta"><%= c.competencia %> · <%= c.horas %> · <%= c.n_modulos %> módulos · nivel <%= c.nivel %></span></span></summary>
 <div class="curso-cuerpo">
 <p><%= c.description %></p>
-<p class="pie"><% if (c.campus) { %><a href="<%- c.campus %>">Curso en el Campus UMH</a> (acceso con identificación)<% } %><% if (c.campus && c.coleccion) { %> · <% } %><% if (c.coleccion) { %><a href="<%- c.coleccion %>">Colección del curso en RediUMH</a><% } %></p>
+<p class="pie"><% if (c.campus) { %><a href="<%- c.campus %>">Curso en el Campus UMH</a> (acceso con identificación)<% } %></p>
 <% for (const m of c.modulos) { %>
 <div class="modulo" data-texto="<%= [m.num, m.titulo, m.descripcion, m.objetivos, m.contenidos, c.title].join(' ').toLowerCase() %>">
 <div class="mod-cab"><span class="mod-num"><%= m.num %></span><h4><%= m.titulo %></h4><span class="mod-h"><%= m.horas %></span></div>

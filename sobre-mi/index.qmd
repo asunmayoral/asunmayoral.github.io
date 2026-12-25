@@ -11,9 +11,9 @@ description: "María Asunción Martínez Mayoral"
 
 Nacida en Albacete el año en que la librería `time` de Python empieza a contar las fechas; hace ya un capacho de años. Criada en una familia humilde y muy muy trabajadora, empecé la Licenciatura en Ciencias Matemáticas en 1988 en la Universidad de Murcia. Me licencié en la especialidad de Estadística e Investigación Operativa (más estadística que IO) en la Universitat de València en 1993.
 
-Entre 1993 y 1997 fui becaria FPI en el Departament d'Estadística i Investigació Operativa de la UV, aprendiendo un montón con gente maravillosa y disfrutando de mi gran jefa Susi Bayarri y otras muy buenas gentes con quienes todavía comparto buenos momentos. Me doctoré en 1998 con una tesis bayesiana sobre replicación de experimentos y meta-análisis.
+Entre 1994 y 1997 fui becaria FPI de la Generalitat Valenciana en el Departament d'Estadística i Investigació Operativa de la UV, aprendiendo un montón con gente maravillosa y disfrutando de mi gran jefa Susi Bayarri y otras muy buenas gentes con quienes todavía comparto buenos momentos. Me doctoré en 1998 con una tesis bayesiana sobre replicación de experimentos y meta-análisis.
 
-En 1997 inauguramos la Universidad Miguel Hernández de Elche y comencé a trabajar como Ayudante. Tras un recorrido completo como ayudante doctora y profesora de escuela universitaria, conseguí la titularidad de universidad en 2008. En 2007 me liaron en gestión universitaria como vicerrectora adjunta para innovación, y ahí estuve hasta 2019, aprendiendo muchísimo y evolucionando más. En 2010 pusimos en marcha el Máster en Formación del Profesorado de ESO, Bachillerato, FP y EI de la UMH, y ahí trabajamos una barbaridad y con muchísima ilusión por formar bien, aprendiendo también mucho de magníficos profesores de Secundaria hasta 2020.
+En 1997 inauguramos la Universidad Miguel Hernández de Elche y comencé a trabajar como Ayudante. Tras un recorrido completo como ayudante y profesora titular de escuela universitaria, conseguí la titularidad de universidad en 2008. En 2007 me liaron en gestión universitaria como vicerrectora adjunta para innovación, y ahí estuve hasta 2019, aprendiendo muchísimo y evolucionando más. En 2010 pusimos en marcha el Máster en Formación del Profesorado de ESO, Bachillerato, FP y EI de la UMH, y ahí trabajamos una barbaridad y con muchísima ilusión por formar bien, aprendiendo también mucho de magníficos profesores de Secundaria hasta 2020.
 
 Desde 2020 hemos emprendido diversos proyectos formativos en competencia digital (con Prodigital), en programación y análisis con Python (con IA4Legos), y en divulgación estadística (con Va De Dades), y también investigadores en economía y sanidad, combinando estadística e IA, y por supuesto, sigo disfrutando con la docencia y aprendiendo sin tregua.
 
@@ -34,11 +34,11 @@ Respecto a mi parte más personal, sigo casada más de 25 años con otro estadí
 - [2008–]{.anio} Profesora Titular de Universidad.
 - [2007–2019]{.anio} Vicerrectora Adjunta para la Innovación.
 - [2002–2008]{.anio} Profesora Titular de Escuela Universitaria.
-- [1997–2002]{.anio} Ayudante y Ayudante Doctora.
-- [1994–1997]{.anio} Becaria FPI del Ministerio.
+- [1997–2002]{.anio} Ayudante de Universidad.
+- [1994–1997]{.anio} Becaria FPI de la Generalitat Valenciana, en la Universitat de València.
 :::
 
-La organización de ferias, concursos y jornadas está en [Divulgación](../divulgacion/index.qmd).
+La organización de ferias, concursos y jornadas está en [Innovación y divulgación](../innovacion/index.qmd).
 
 :::
 

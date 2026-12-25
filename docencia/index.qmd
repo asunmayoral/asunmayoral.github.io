@@ -1,16 +1,19 @@
 ---
 title: "Docencia"
-description: "Asignaturas de grado y postgrado, formación continua y del profesorado, innovación docente y proyectos formativos. Los materiales de cada curso están en Recursos."
+description: "Las clases que doy: grado, postgrado, formación continua y formación del profesorado. Los materiales de cada curso están en Recursos."
 listing:
   - id: imparto
     contents: docencia.yml
     template: ../_templates/docencia-tarjetas.ejs
     page-size: 500
+  - id: doc-cursos
+    contents: docencia.yml
+    template: ../_templates/docencia-cursos.ejs
+    page-size: 500
   - id: doc-tiempo
     contents:
       - docencia.yml
       - trabajos.yml
-      - ../proyectos/proyectos.yml
       - ../investigacion/investigacion.yml
     template: ../_templates/docencia-tiempo.ejs
     page-size: 500
@@ -18,7 +21,6 @@ listing:
     contents:
       - docencia.yml
       - trabajos.yml
-      - ../proyectos/proyectos.yml
     template: ../_templates/docencia-bloques.ejs
     page-size: 500
   - id: doc-blog
@@ -29,24 +31,61 @@ listing:
     page-size: 500
 ---
 
-## Asignaturas que imparto
+## Este curso
 
 ::: {#imparto}
 :::
 
-## La docencia, de un vistazo
+## Cursos y formación
 
-Cada barra es una asignatura o un curso, colocada en los años en que la he impartido; las de tono fuerte siguen en marcha. Al pulsar en una barra, o en el nombre de la fila, se abre su ficha más abajo.
+Lo que imparto, y he impartido, a profesorado, profesionales y estudiantes de postgrado. Los botones muestran solo los cursos de un tema.
+
+::: {#doc-cursos}
+:::
+
+## Cursos en abierto, para seguir por tu cuenta
+
+Los preparamos en equipo en [Unidigital UMH](../innovacion/index.qmd#materiales), con fondos europeos de recuperación. No son cursos que yo haya impartido, sino materiales libres para aprender a tu ritmo o usar en clase.
+
+```{=html}
+<div class="tarjetas cursos-abiertos">
+<div class="tarjeta">
+<span class="pie">Prodigital · competencia digital</span>
+<h3><a href="../blog/posts/2026-11-07-cursos-unidigital-prodigital/index.html">Competencia digital, ciudadana y docente</a></h3>
+<p class="desc">Siete cursos cortos y 37 módulos, con PDF, vídeo y cuestionario, para comunicar, buscar, crear y compartir contenidos.</p>
+</div>
+<div class="tarjeta">
+<span class="pie">Simustat · estadística con Python</span>
+<h3><a href="https://unidigitalsimustat.umh.es/contenidos/">Python, datos, probabilidad e inferencia</a></h3>
+<p class="desc">Cuadernos de Google Colab para clases de 60 a 90 minutos, con un reto de análisis de datos al final de cada unidad.</p>
+</div>
+<div class="tarjeta">
+<span class="pie">IASAC · inteligencia artificial</span>
+<h3>Machine Learning y Deep Learning con Python</h3>
+<p class="desc">Dos cursos en cuadernos Jupyter: aprendizaje automático con Scikit-learn y redes neuronales con Keras y Hugging Face.</p>
+<p><a href="https://unidigitaliasac.unizar.es/ficha/librerias-machine-learning-nivel-intermedio">Machine Learning</a> · <a href="https://unidigitaliasac.unizar.es/ficha/librerias-de-deep-learning">Deep Learning</a></p>
+</div>
+</div>
+```
+
+## Trayectoria docente
+
+Las clases que he dado desde 1997. Pulsa en cada apartado para desplegarlo.
+
+<details class="acordeon" id="linea-temporal">
+<summary>Línea temporal</summary>
+
+Cada barra es una asignatura o un curso, colocada en los años en que la he impartido; las de tono fuerte siguen en marcha. Al pulsar en una barra se abre su ficha.
 
 ::: {#doc-tiempo}
 :::
 
-## Toda la docencia
-
-Pulsa en cada apartado para desplegarlo.
+</details>
 
 ::: {#doc-bloques}
 :::
+
+Los proyectos de innovación docente y los materiales formativos en abierto están en [Innovación y divulgación](../innovacion/index.qmd#innovacion).
 
 ::: {.blog-caja}
 ## En el blog
