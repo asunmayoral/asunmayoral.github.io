@@ -105,4 +105,4 @@ En el blog: [en Programa CIO](../../blog/posts/2015-05-12-fecitelx2015-en-progra
 :::
 :::
 
-[Volver a Divulgación](../index.qmd){.btn-pill .line}
+[Volver a Innovación y divulgación](../../innovacion/index.qmd){.btn-pill .line}

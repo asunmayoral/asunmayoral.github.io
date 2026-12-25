@@ -1,7 +1,7 @@
 <%
-// Recuadro «En el blog»: entradas con la categoría Divulgación (las 6 más recientes),
+// Recuadro «En el blog»: entradas con la categoría Innovación o Divulgación (las 6 más recientes),
 // en rejilla compacta de fichas con miniatura. Para mostrar más o menos, cambia el número de slice().
-const sel = items.filter(i => (i.categories || []).some(c => c === 'Divulgación')).slice(0, 6);
+const sel = items.filter(i => (i.categories || []).some(c => c === 'Innovación' || c === 'Divulgación')).slice(0, 6);
 %>
 <div class="blog-mini">
 <% for (const item of sel) { %>

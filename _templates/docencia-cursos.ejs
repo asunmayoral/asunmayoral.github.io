@@ -1,0 +1,83 @@
+<%
+// «Cursos y formación» de Docencia: entradas de docencia.yml con bloque profesorado, continua o postgrado.
+// Un acordeón abierto por público (lista `grupos`) y, encima, botones que filtran por el campo `temas`.
+// Enlaces directos a un tema: docencia/index.html#tema-datos | #tema-comunicacion | #tema-metodologia
+const HOY = new Date().getFullYear();
+const slug = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+const actual = (i) => !i.hasta || Number(i.hasta) > HOY;
+const fin = (i) => i.hasta ? Number(i.hasta) : 9999;
+const orden = (a, b) => (actual(b) - actual(a)) || (fin(b) - fin(a)) || (Number(b.desde) - Number(a.desde));
+const grupos = [
+  { id: 'profesorado', title: 'Formación del profesorado', intro: 'Cursos y talleres para profesorado universitario y, a través de los CEFIRE, de Secundaria y otros niveles.' },
+  { id: 'continua', title: 'Formación continua', intro: 'Cursos para públicos diversos y para el personal de administración de la UMH.' },
+  { id: 'postgrado', title: 'Máster y doctorado', intro: '' }
+].map(g => ({ ...g, xs: items.filter(i => i.bloque === g.id).sort(orden) }));
+const cursos = grupos.flatMap(g => g.xs);
+const temas = [
+  { id: 'datos', texto: 'Estadística, datos e IA' },
+  { id: 'comunicacion', texto: 'Comunicación y herramientas web' },
+  { id: 'metodologia', texto: 'Metodología docente' }
+].map(t => ({ ...t, n: cursos.filter(i => (i.temas || []).includes(t.id)).length }));
+const nivel = (i) => i.bloque !== 'postgrado' ? '' : (/doctorado/i.test(i.detalle || '') ? 'Doctorado' : 'Máster');
+const anios = (i) => i.anios || (i.hasta ? (Number(i.hasta) === Number(i.desde) ? String(i.desde) : i.desde + '–' + i.hasta) : 'Desde ' + i.desde);
+const periodo = (xs) => Math.min(...xs.map(i => Number(i.desde))) + '–' + (xs.some(actual) ? 'hoy' : Math.max(...xs.map(i => Number(i.hasta))));
+%>
+<div class="cursos-temas" id="cursos">
+<% for (const t of temas) { %><span id="tema-<%= t.id %>"></span><% } %>
+<div class="chips" role="group" aria-label="Filtrar los cursos por tema">
+<button type="button" class="chip" data-tema="" aria-pressed="true">Todos <span class="chip-n"><%= cursos.length %></span></button>
+<% for (const t of temas) { %><button type="button" class="chip" data-tema="<%= t.id %>" aria-pressed="false"><%= t.texto %> <span class="chip-n"><%= t.n %></span></button>
+<% } %>
+</div>
+<p class="visually-hidden" id="cursos-n" aria-live="polite"></p>
+<% for (const g of grupos) { if (!g.xs.length) continue; %>
+<details class="acordeon curso-grupo d-<%= g.id %>" id="<%= g.id %>" open>
+<summary><span class="inv-sum"><span><%= g.title %></span><span class="inv-resumen"><span class="grupo-n"><%= g.xs.length %></span> en total · <%= periodo(g.xs) %></span></span></summary>
+<% if (g.intro) { %><p class="grupo-intro"><%= g.intro %></p><% } %>
+<% for (const i of g.xs) { %>
+<div class="asig curso-fila" data-temas="<%= (i.temas || []).join(' ') %>" id="<%= i.id || ('doc-' + i.desde + '-' + slug(i.title)) %>">
+<p><span class="anio"><%= anios(i) %></span> <% if (actual(i)) { %><span class="tag t-activo">En curso</span> <% } %><% if (nivel(i)) { %><span class="tag tag-outline"><%= nivel(i) %></span> <% } %><strong><%= i.title %></strong><% if (i.detalle) { %>. <%= i.detalle %><% } %>.<% for (const e of (i.enlaces || []).filter(e => e.url)) { %> · <a href="<%- e.url %>"><%= e.texto %></a><% } %></p>
+<% if (i.cursos && i.cursos.length) { %><ul class="detalle"><% for (const c of i.cursos) { %><li><%= c.anio %> · <%= c.title %><% if (c.horas) { %> (<%= c.horas %>)<% } %></li><% } %></ul><% } %>
+<% if (i.ediciones && i.ediciones.length) { %><details class="cursos-ediciones"><summary>Ver las <%= i.ediciones.length %> ediciones</summary><ul class="detalle"><% for (const e of i.ediciones) { %><li><%= e.anio %> · <%= e.programa %>, <%- e.universidad %></li><% } %></ul></details><% } %>
+</div>
+<% } %>
+</details>
+<% } %>
+</div>
+
+<script>
+(function () {
+const caja = document.getElementById('cursos');
+const chips = Array.from(caja.querySelectorAll('.chip'));
+const filas = Array.from(caja.querySelectorAll('.curso-fila'));
+const grupos = Array.from(caja.querySelectorAll('.curso-grupo'));
+function filtrar(tema) {
+filas.forEach(f => { f.hidden = !!tema && !f.dataset.temas.split(' ').includes(tema); });
+chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.tema === tema ? 'true' : 'false'));
+grupos.forEach(g => {
+const n = g.querySelectorAll('.curso-fila:not([hidden])').length;
+const total = g.querySelectorAll('.curso-fila').length;
+g.querySelector('.grupo-n').textContent = n === total ? n : n + ' de ' + total;
+g.hidden = n === 0;
+if (tema && n) g.open = true;
+});
+document.getElementById('cursos-n').textContent = filas.filter(f => !f.hidden).length + ' cursos';
+}
+chips.forEach(c => c.addEventListener('click', () => filtrar(c.dataset.tema)));
+// Un enlace a un tema lo filtra; un enlace a algo que el filtro esconde lo vuelve a mostrar
+function mostrar(id) {
+const el = id && document.getElementById(id);
+if (el && (el.hidden || el.closest('.curso-grupo[hidden]'))) filtrar('');
+}
+function desdeHash() {
+const id = decodeURIComponent(location.hash.slice(1));
+if (id.indexOf('tema-') === 0) { filtrar(id.slice(5)); caja.scrollIntoView(); } else mostrar(id);
+}
+document.addEventListener('click', e => {
+const a = e.target.closest && e.target.closest('a[href^="#"]');
+if (a) mostrar(decodeURIComponent(a.getAttribute('href').slice(1)));
+});
+window.addEventListener('hashchange', desdeHash);
+desdeHash();
+})();
+</script>

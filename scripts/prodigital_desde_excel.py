@@ -99,7 +99,6 @@ for f in filas:
             "contenidos": limpio(f["CONTENIDOS"]),
             "evaluacion": limpio(f["SISTEMA DE EVALUACIÓN"]),
             "profesorado": limpio(f["PROFESORADO"]),
-            "coleccion": url(f["ENLACES_HANDLE"]),
             "campus": campus.get(idc[1:]),
         })
     else:

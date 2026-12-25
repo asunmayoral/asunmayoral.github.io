@@ -1,17 +1,17 @@
-# Proyectos y contratos. Ya no hay página Proyectos: cada entrada sale en Docencia, Divulgación o Investigación
+# Proyectos y contratos. Ya no hay página Proyectos: cada entrada sale en Innovación y divulgación o en Investigación
 # según su `categoria`. Fuente principal: CVN de Asun (completo, dic. 2025) y entradas del blog.
 # Campos:
 #   title        nombre del proyecto
-#   categoria    Innovación docente | Materiales formativos (salen en Docencia) · Divulgación (sale en Divulgación)
-#                · Investigación | Contratos (salen en Investigación)
-#   estado       Activo | Histórico   (los activos salen también en la portada)
+#   categoria    Divulgación | Innovación docente | Materiales formativos (salen en «Innovación y divulgación»,
+#                cada una en su apartado) · Investigación | Contratos (salen en Investigación)
+#   estado       Activo | Histórico   (los activos salen también en la portada y, si no son de
+#                investigación, destacados en «En marcha» de Innovación y divulgación)
 #   anios        texto con las fechas ("2021-2022", "Desde 2022-23")
 #   orden        número para ordenar dentro de cada categoría (mayor = antes; usa el año de inicio)
 #   linea        (opcional) línea de investigación: bayes | ambiente | salud | educacion | ia | sociedad.
 #                Con `linea`, `desde` y `hasta` (años) el proyecto aparece también en la página Investigación
 #                y en su línea temporal.
-#   desde, hasta (opcional) años de inicio y fin. Los de Innovación docente y Competencia digital los usa
-#                la línea temporal de Docencia.
+#   desde, hasta (opcional) años de inicio y fin. En los demás son informativos.
 #   description  qué es, en una o dos frases
 #   papel        (opcional) equipo o IP (IP = quien figura como director en el CVN)
 #   financiacion (opcional) entidad y código de la convocatoria (sin importes)
@@ -88,16 +88,6 @@
   mas: https://sites.google.com/umh.es/iaestadisticavadedades/inicio
   mas_texto: "Curso IA generativa y estadística (CEFIRE Gandía, 2026)"
 
-- title: "Ayudas UMH para la difusión de la ciencia, la tecnología y la innovación"
-  categoria: Divulgación
-  estado: Histórico
-  anios: "2021 y 2024"
-  orden: 2024
-  description: "Proyectos de difusión científica financiados en convocatoria competitiva de la UMH."
-  detalle:
-    - "2024 · VITDIF24/80 · IP: A. M. Mayoral"
-    - "2021 · VIDIF21/68 · IP: A. M. Mayoral"
-
 - title: "TFGi: Trabajos Fin de Grado Interdisciplinares"
   categoria: Innovación docente
   estado: Histórico
@@ -121,7 +111,7 @@
   desde: 2021
   hasta: 2021
   description: "Protocolización de una metodología activa y conectada en Mejora de Procesos (Grado en Estadística Empresarial), con todos los recursos generados en abierto."
-  papel: "IP: A. M. Mayoral"
+  papel: "IP: J. Morales"
   financiacion: "UMH, PIEU/2020/06"
   path: https://sites.google.com/umh.es/mar-conect/
   mas: /blog/posts/2021-07-26-mar-conect-metodologias-activas-en-red-aprendizaje-conectado/index.html
@@ -222,16 +212,19 @@
   description: "Organización de cinco ediciones de las jornadas de innovación docente de la universidad."
 
 - title: "Outdoor Training on Business Intelligence"
-  categoria: Divulgación
+  categoria: Investigación
   estado: Histórico
   anios: "2007-2009, 2 ediciones"
-  orden: 2007.5
+  orden: 2007.4
+  linea: sociedad
+  desde: 2007
+  hasta: 2009
+  papel: "Organización de las jornadas de la red GESTINFO. IP de la ayuda de 2009: J. Morales"
+  financiacion: "Conselleria de Educación, AORG/2009/009"
   description: "Organización de dos ediciones de estas jornadas, vinculadas a la red de investigación GESTINFO y a una ayuda para la organización de jornadas."
   detalle:
     - "2009 · 2nd Outdoor Training on Business Intelligence · Conselleria de Educación, AORG/2009/009 · IP: J. Morales"
     - "2007-2008 · Red GESTINFO: gestión de conocimiento para la planificación estratégica en la empresa · Conselleria de Empresa, Universidad y Ciencia, ARVIV/2007/104 · IP: A. M. Mayoral"
-  mas: /investigacion/index.html#pro-gestinfo-gestion-de-conocimiento-para-la
-  mas_texto: "Red GESTINFO en Investigación"
 
 - title: "Escuela de Verano UMH en Estadística y Optimización"
   categoria: Divulgación
@@ -299,14 +292,14 @@
 - title: "ChiQuiMeats"
   categoria: Investigación
   estado: Histórico
-  anios: "2017-2019"
-  orden: 2017
+  anios: "2016-2020"
+  orden: 2016
   linea: ambiente
-  desde: 2017
-  hasta: 2019
-  description: "Proyecto europeo del grupo de investigación IPOA sobre chía y quinoa en productos cárnicos saludables."
-  papel: "Divulgación del proyecto y mantenimiento de su web"
-  financiacion: "Unión Europea"
+  desde: 2016
+  hasta: 2020
+  description: "Proyecto del grupo de investigación IPOA sobre coproductos de la quinoa y la chía como ingredientes alimentarios y su aplicación en productos cárnicos. Además de participar en el equipo, me encargué de la divulgación y de la web del proyecto."
+  papel: "IP: J. A. Pérez Álvarez"
+  financiacion: "Ministerio de Economía y Competitividad y fondos FEDER (UE), AGL2016-75687-C2-2-R"
   path: /blog/posts/2017-03-23-chiquimeats/index.html
 
 - title: "Nuevos recursos y bioproductos basados en residuos de especies palmáceas orientados al secuestro de carbono y estrategias de mitigación"
@@ -387,7 +380,7 @@
   desde: 2000
   hasta: 2001
   description: "Proyecto de investigación metodológica."
-  papel: "IP: A. M. Mayoral"
+  papel: "IP: J. Morales"
   financiacion: "Conselleria de Cultura, Educación y Ciencia, GV99-159-1-01"
 
 - title: "Teoría asintótica y soluciones computacionales en el tratamiento discreto de datos de naturaleza continua"
@@ -399,7 +392,7 @@
   desde: 2000
   hasta: 2001
   description: "Proyecto de investigación metodológica."
-  papel: "IP: A. M. Mayoral"
+  papel: "IP: J. Morales"
   financiacion: "Conselleria de Cultura, Educación y Ciencia, INV00-01-22"
 
 - title: "Ayuda a infraestructura de material científico"
@@ -408,20 +401,20 @@
   anios: "1999"
   orden: 1999
   description: "Ayuda a infraestructura por departamentos con cargo a fondos FEDER."
-  papel: "IP: A. M. Mayoral"
+  papel: "IP: J. Morales"
   financiacion: "Fondos FEDER"
 
 - title: "Cátedra de Transformación del Modelo Económico"
   categoria: Investigación
-  estado: Histórico
-  anios: "2025"
+  estado: Activo
+  anios: "2025-2026"
   orden: 2025
   linea: sociedad
   desde: 2025
-  hasta: 2025
+  hasta: 2026
   description: "Convenio de colaboración entre la Generalitat, a través de la Conselleria de Hacienda y Economía, y la UMH para el funcionamiento de la cátedra."
   papel: "IP: A. M. Mayoral y J. V. Segura"
-  financiacion: "Generalitat Valenciana, CONSELLHACIEN1.25X"
+  financiacion: "Generalitat Valenciana, CONSELLHACIEN1.25X y CONSELLHACIEN1.26X"
 
 - title: "Inteligencia artificial para el pronóstico cardiológico"
   categoria: Investigación
@@ -491,7 +484,7 @@
   linea: sociedad
   desde: 2007
   hasta: 2008
-  description: "Red de grupos y centros de investigación (9 participantes). En su marco organizamos las jornadas Outdoor Training on Business Intelligence, recogidas en Divulgación."
+  description: "Red de grupos y centros de investigación (9 participantes). En su marco organizamos las jornadas Outdoor Training on Business Intelligence, que aparecen aparte en esta misma línea."
   papel: "IP: A. M. Mayoral"
   financiacion: "Conselleria de Empresa, Universidad y Ciencia, ARVIV/2007/104"
 
@@ -623,7 +616,7 @@
   desde: 2006
   hasta: 2007
   description: "Contrato con el Ayuntamiento de Elche (6 participantes), de un año y cuatro meses."
-  papel: "IP: A. M. Mayoral"
+  papel: "IP: J. Morales"
   financiacion: "Ayuntamiento de Elche, AYELCHE3.06X"
 
 - title: "Convenio de colaboración en materia de asesoramiento sobre la I+D+i de la Comunidad Valenciana"

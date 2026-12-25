@@ -63,13 +63,13 @@
   punto: true
   desde: 1998
 - clase: etapa
-  title: "Becaria FPI (Universitat de València)"
+  title: "Becaria FPI de la Generalitat Valenciana, en la Universitat de València"
   corto: "Beca FPI"
   fila: 1
   desde: 1994
   hasta: 1997
 - clase: etapa
-  title: "Ayudante y Ayudante Doctora (UMH)"
+  title: "Ayudante de Universidad (UMH)"
   corto: "Ayudante"
   fila: 1
   desde: 1997

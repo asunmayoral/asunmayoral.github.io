@@ -12,12 +12,12 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 | `recursos/recursos.yml` | **Catálogo de recursos.** Una entrada por recurso |
 | `recursos/<tema>/index.qmd` | Páginas propias de recursos alojados aquí (p. ej. `bayesiana/`) |
 | `proyectos/proyectos.yml` | Proyectos y contratos (solo datos; no hay página Proyectos). La `categoria` decide en qué página sale cada uno |
-| `divulgacion/index.qmd` | Divulgación: dos acordeones (`details.acordeon.proyectos`, escritos en el propio qmd): «Concursos, ferias y jornadas», que lista todo lo que hay en `proyectos.yml` con `categoria: Divulgación` (no hay lista aparte de jornadas escrita a mano), y «Enseñar a comunicar ciencia»; debajo, el recuadro del blog |
+| `innovacion/index.qmd` | Innovación y divulgación: lo que Asun organiza o prueba fuera del aula. «En marcha» (`innovacion-marcha.ejs`: lo que tiene `estado: Activo`) y tres acordeones (`innovacion-bloques.ejs`): «Concursos, ferias y jornadas» (`#eventos`), «Proyectos de innovación docente» (`#innovacion`) y «Materiales formativos en abierto» (`#materiales`). Todo sale de `proyectos.yml`. `/divulgacion/` redirige aquí |
 | `divulgacion/jic/`, `divulgacion/fecitelx/` | Páginas de eventos por ediciones (Jornadas JIC 2017-2018 y FeCiTElx 2015-2018) con sus documentos. Cada edición es un bloque `.edicion` (con chapa redonda `.edicion-chapa` o logotipo apaisado `.con-logo` / `.edicion-logo`), datos en `.edicion-dato` y documentos como enlaces `.perfil`. Sus PDF son la excepción a la regla `*.pdf` de `.gitignore` y se publican por `resources` de `_quarto.yml`; una página nueva de este tipo necesita añadir su carpeta en los dos sitios |
 | `blog/posts/AAAA-MM-DD-slug/index.qmd` | Entradas del Blog; imágenes en la misma carpeta |
 | `investigacion/index.qmd` | Perfil investigador: línea temporal, líneas de trabajo, publicaciones y entradas del blog relacionadas |
 | `investigacion/investigacion.yml` | Líneas, etapas profesionales, publicaciones y tesis (los proyectos salen de `proyectos/proyectos.yml`) |
-| `docencia/index.qmd` | Docencia: tarjetas de lo que imparte, línea temporal y acordeones por nivel |
+| `docencia/index.qmd` | Docencia (solo clases): «Este curso» (tarjetas), «Cursos y formación» (un acordeón abierto por público: profesorado, continua, máster y doctorado; con botones por tema), «Cursos en abierto» (Prodigital, Simustat e IASAC: materiales de su autoría que no ha impartido; tarjetas escritas en el qmd) y «Trayectoria docente» (acordeones: línea temporal, grado y licenciatura, trabajos dirigidos) |
 | `docencia/docencia.yml` | Asignaturas, cursos y trabajos dirigidos (una entrada por cada uno) |
 | `sobre-mi/` | Página fija (contacto y perfiles) |
 | `404.qmd` | Página de «no encontrada» |
@@ -47,7 +47,7 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 - Entrada del blog: `blog/posts/2026-11-07-cursos-unidigital-prodigital/` (un acordeón por curso, fichas de módulo con PDF, vídeo, cuestionario, infografía y ficha en RediUMH, y buscador).
 - Los datos salen de la hoja de cálculo del proyecto, guardada en `fuentes/CURSOS_Y_RECURSOS.xlsx` (excluida de git porque tiene columnas internas).
 - Tras cambiar la hoja: `python scripts/prodigital_desde_excel.py`. Los resúmenes de las tarjetas están en el diccionario `RESUMENES` del script. Regenera `cursos.yml` de la entrada y `recursos/recursos-prodigital.yml` (las 7 fichas del catálogo). No se editan a mano.
-- Se enlaza desde Recursos (buscador: `?q=Unidigital-Prodigital`), Docencia › Formación continua y el proyecto Unidigital-Prodigital.
+- Se enlaza desde Recursos (buscador: `?q=Unidigital-Prodigital`), Docencia › «Cursos en abierto» y el proyecto Unidigital-Prodigital. Las páginas de colección por curso de RediUMH ya no existen (dic. 2026): solo se enlazan las fichas de los módulos.
 
 ### Escribir una entrada del blog
 - Carpeta nueva `blog/posts/AAAA-MM-DD-slug-corto/` con `index.qmd`.
@@ -57,14 +57,14 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 
 ### Añadir o actualizar un proyecto
 Entrada en `proyectos/proyectos.yml` (los campos están descritos al principio del fichero).
-- `categoria` decide la página (los tres perfiles del menú: Docencia, Investigación, Divulgación):
-  - `Innovación docente` y `Materiales formativos` → acordeón «Innovación docente y proyectos formativos» de `docencia/index.qmd`. `Materiales formativos` son los proyectos de generación de materiales de Unidigital UMH (fondos UE del Plan de Recuperación, 2021-2022): Prodigital (IP), IASAC y Simustat. IA4legos es un programa de cursos y está en Docencia › Formación continua (2023-2025).
-  - `Divulgación` (concursos, ferias, jornadas, congresos de estudiantes) → `divulgacion/index.qmd`.
+- `categoria` decide la página. Criterio (dic. 2026): **si Asun da clase, es Docencia; si lo organiza o lo prueba, es Innovación y divulgación**. No se decide por el tema.
+  - `Innovación docente` y `Materiales formativos` → sus acordeones en `innovacion/index.qmd`. `Materiales formativos` son los proyectos de generación de materiales de Unidigital UMH (fondos UE del Plan de Recuperación, 2021-2022): Prodigital (IP), IASAC y Simustat. IA4legos es un programa de cursos y está en Docencia › Formación continua (2023-2025).
+  - `Divulgación` (concursos, ferias, jornadas, congresos de estudiantes) → «Concursos, ferias y jornadas» de `innovacion/index.qmd`. Las jornadas de una red de investigación (Outdoor Training, red GESTINFO) van en Investigación.
   - `Investigación` y `Contratos` → `investigacion/index.qmd`, dentro de su `linea` (sin `linea` van a «Otras ayudas»).
   - Un proyecto docente que generó publicaciones lleva además `linea`, `desde` y `hasta` y aparece también en Investigación (ADAS, PIC, TFGi).
-- Regla general: cada cosa tiene **una sola casa** y desde las demás se enlaza, no se duplica. Los cursos sobre comunicación científica son docencia: viven en Docencia y Divulgación solo los enlaza (bloque «Enseñar a comunicar ciencia»).
+- Regla general: cada cosa tiene **una sola casa** y desde las demás se enlaza, no se duplica. Los cursos sobre comunicación científica son docencia: viven en Docencia, tema «Comunicación y herramientas web», e Innovación y divulgación solo los enlaza.
 - `/proyectos/` redirige a Investigación (`aliases`).
-- `estado: Activo` añade la etiqueta «En marcha» y lo muestra en la portada. Si termina, cambia a `Histórico`.
+- `estado: Activo` lo muestra en la portada y, si no es de investigación, destacado en «En marcha» de Innovación y divulgación (sin repetirlo en su acordeón). Si termina, cambia a `Histórico`.
 - `orden`: año de inicio (ordena de más reciente a más antiguo dentro de cada categoría).
 - Fuente de datos para completar: el CVN de Asun (no se sube nunca al repositorio: contiene datos personales).
 - IP = quien figura como «Director» en el CVN (si es Asun, «IP: A. M. Mayoral»). No se usa otra figura de dirección.
@@ -76,33 +76,33 @@ La página `investigacion/index.qmd` no se edita para añadir contenido: se gene
 - **Proyecto o contrato**: se añade en `proyectos/proyectos.yml`; si lleva `linea`, `desde` y `hasta` sale también en Investigación.
 - Cada línea es un acordeón (`details.acordeon.inv-linea`), cerrado por defecto; se abre al llegar desde la línea temporal.
 - **Líneas** (`clase: linea`): bayes, ambiente, salud, educacion, ia, sociedad. Una línea nueva necesita además su color en `styles/mystat.scss` (clase `.l-<id>`). `activa: true` la prolonga hasta hoy.
-- **Blog**: recuadro «En el blog» (`.blog-caja`) al final de las páginas principales, con las seis entradas más recientes de sus categorías en fichas compactas con miniatura: Investigación (Investigación, Publicación), Divulgación (Divulgación), Docencia (Docencia, Innovación) y Recursos (Recursos). Cada página tiene su plantilla `_templates/<pagina>-blog.ejs`; las categorías y el número (`slice()`) se cambian ahí. La portada usa las mismas fichas en la franja «Del blog» (`_templates/blog-lista.ejs`, sin filtro; el número es `max-items` en `index.qmd`). Blog y Sobre mí no llevan recuadro.
+- **Blog**: recuadro «En el blog» (`.blog-caja`) al final de las páginas principales, con las seis entradas más recientes de sus categorías en fichas compactas con miniatura: Investigación (Investigación, Publicación), Innovación y divulgación (Innovación, Divulgación), Docencia (Docencia) y Recursos (Recursos). Cada página tiene su plantilla `_templates/<pagina>-blog.ejs`; las categorías y el número (`slice()`) se cambian ahí. La portada usa las mismas fichas en la franja «Del blog» (`_templates/blog-lista.ejs`, sin filtro; el número es `max-items` en `index.qmd`). Blog y Sobre mí no llevan recuadro.
 - El texto de presentación sale del resumen del CVN; el CVN no se sube nunca (`CVN*.pdf` está en `.gitignore`).
 
 ### Docencia
-La página `docencia/index.qmd` no se edita para añadir contenido: se genera con tres plantillas (`_templates/docencia-*.ejs`).
+La página `docencia/index.qmd` no se edita para añadir contenido: se genera con las plantillas `_templates/docencia-*.ejs`.
+- **Temas**: cada entrada de postgrado, continua o profesorado lleva `temas` (lista: `datos`, `comunicacion`, `metodologia`), que decide con qué botones sale en «Cursos y formación». Enlace directo a un tema: `docencia/index.html#tema-comunicacion`.
 - Grado, licenciaturas y másteres de la UMH están confirmados por Asun con el CVN de docencia (nov. 2026); no se añaden asignaturas UMH que no estén ahí sin preguntar.
 - **TFG y TFM dirigidos**: la fuente es `fuentes/TFG_TFM_dirigidos.xlsx` (excluida de git: tiene notas). Pestañas TFG y TFM; las columnas «Título (web)» y «Estudiante (web)» son lo que se publica. Tras cambiar la hoja: `python3 scripts/trabajos_desde_excel.py`, que regenera `docencia/trabajos.yml` (no se edita a mano). Se publica: TFG con título, estudiante, curso, codirección y enlace a RediUMH (columna «Repositorio (RediUMH)»); TFG agrupados por titulación; TFM resumidos por especialidad y con la lista de títulos y autores por curso. Nunca se publican notas. En la línea temporal salen como puntos (TFG rellenos, TFM huecos).
 - **Tesis doctorales dirigidas**: no van en Docencia, sino en `investigacion/investigacion.yml` (`clase: tesis`, `autores: "Nombre (tesis dirigida)"`); el acordeón de TFG enlaza a Investigación.
 - **Asignatura o curso nuevo**: una entrada en `docencia/docencia.yml` (los campos están descritos al principio del fichero): `title`, `bloque` (grado | licenciatura | postgrado | continua | profesorado | direccion), `desde`, `hasta`, `detalle`, `enlaces`.
 - Sin `hasta` (o con `hasta` posterior al año actual) la entrada está **en curso**: barra de tono fuerte en la línea temporal y etiqueta «En curso». Cuando deja de impartirse, se añade `hasta`.
-- `tarjeta: true` la muestra además en «Asignaturas que imparto» (no la marca como actual: eso depende solo de `hasta`). La tarjeta pone arriba la titulación (el `detalle` hasta el primer punto) y debajo el resto; el título enlaza a `path` o, si no hay, al primer enlace.
+- `tarjeta: true` la muestra además en «Este curso» (no la marca como actual: eso depende solo de `hasta`). La tarjeta pone arriba la titulación (el `detalle` hasta el primer punto) y debajo el resto; el título enlaza a `path` o, si no hay, al primer enlace.
 - Formato homogéneo de `detalle`: «Titulación o entidad. Resto (horas, papel…)», sin punto final. Sin códigos de asignatura ni curso.
 - La docencia oficial en la UMH se ajusta al CVN de docencia. Lo retirado y la versión anterior de lo corregido están en `docencia/docencia-retiradas.yml`, que ninguna página lee. La formación fuera de la UMH y en títulos propios no se contrasta con el CVN.
-- Del Máster de Formación del Profesorado solo se muestra «TICs para la docencia y el aprendizaje».
+- Del Máster de Formación del Profesorado se muestran «TICs para la docencia y el aprendizaje» (impartida) y «Practicum I y II» (tutorización). Los TFM van solo en trabajos dirigidos. La coordinación de seminarios no se publica (dic. 2026).
 - `docencia/docencia-cvn.yml` es la docencia tal como figura en el CVN de docencia UMH, con el mismo esquema más `en_web` y `cvn` (datos de ayuda). Sirve para revisar; ninguna página lo lee. Se regenera con `scripts/cvn_docencia.py` (instrucciones al principio del script).
 - Un programa que agrupa varios cursos (IA4legos) lleva `cursos` (lista de `anio`, `title`, `horas`).
-- Un curso con varias ediciones lleva `ediciones` (lista de `anio`, `programa`, `universidad`) y sale con su tabla.
-- `corto` es el nombre abreviado de la barra; `id` fija el ancla si otra página enlaza a la entrada (Divulgación enlaza a `comunicacion-cientifica` y `comunicacion-web`).
+- Un curso con varias ediciones lleva `ediciones` (lista de `anio`, `programa`, `universidad`) y sale con su lista desplegable.
+- `corto` es el nombre abreviado de la barra; `id` fija el ancla si otra página enlaza a la entrada (`comunicacion-cientifica` y `comunicacion-web`).
 - El orden de las listas es automático (en curso primero; luego de lo más reciente a lo más antiguo).
-- El acordeón «Innovación docente y proyectos formativos» y su fila de la línea temporal salen de `proyectos/proyectos.yml` (necesitan `desde` y `hasta`).
-- La organización de eventos está en `divulgacion/index.qmd`.
+- Los proyectos de innovación, los materiales formativos y la organización de eventos no van en Docencia: están en `innovacion/index.qmd`.
 - El script `_templates/acordeon.html` (incluido en todas las páginas desde `_quarto.yml`) abre el acordeón al que apunta un enlace `#ancla`.
 
 ## Estilo
 - Castellano, tono cercano y claro; primera persona cuando habla Asun.
 - Paleta: fondo crema `#FFFBF2`, tinta `#2F2A36`. Pastel solo para fondos y etiquetas; el texto siempre en tinta o en el tono profundo de cada color:
-  melocotón `#F8D5C2/#A8472A` (Docencia), menta `#CFE9DA/#2F6E50` (Recursos), mantequilla `#FBE8AE/#8A6200` (Divulgación), ciruela `#EBD3E4/#7B2D63` (Blog), cielo `#D3E7F4/#2C628A` (Investigación, cursos Unidigital-Prodigital).
+  melocotón `#F8D5C2/#A8472A` (Docencia), menta `#CFE9DA/#2F6E50` (Recursos), mantequilla `#FBE8AE/#8A6200` (Innovación y divulgación), ciruela `#EBD3E4/#7B2D63` (Blog), cielo `#D3E7F4/#2C628A` (Investigación, cursos Unidigital-Prodigital).
 - Tipografías: Fraunces (títulos), Atkinson Hyperlegible (texto), JetBrains Mono (código), Limelight solo en el logotipo.
 - Nada de datos inventados: si falta un dato, se pregunta.
 
