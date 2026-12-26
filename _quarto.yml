@@ -29,7 +29,7 @@ website:
     left:
       - text: Docencia
         href: docencia/index.qmd
-      - text: Innovación y divulgación
+      - text: Más allá del aula
         href: innovacion/index.qmd
       - text: Investigación
         href: investigacion/index.qmd

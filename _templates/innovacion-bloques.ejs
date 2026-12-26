@@ -1,5 +1,5 @@
 <%
-// Acordeones de Innovación y divulgación. Datos: proyectos/proyectos.yml; la `categoria` decide el apartado.
+// Acordeones de Más allá del aula. Datos: proyectos/proyectos.yml; la `categoria` decide el apartado.
 // Lo que tiene `estado: Activo` no se repite aquí: sale arriba, en «En marcha» (innovacion-marcha.ejs).
 const slug = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 const pro = (c) => items.filter(i => i.categoria === c && i.estado !== 'Activo').sort((a, b) => Number(b.orden) - Number(a.orden));

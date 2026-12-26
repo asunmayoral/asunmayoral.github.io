@@ -9,7 +9,7 @@ $linea: #E9DFCF;
 
 $melocoton: #F8D5C2;   $melocoton-p: #A8472A;   // Docencia
 $menta: #CFE9DA;       $menta-p: #2F6E50;       // Recursos
-$mantequilla: #FBE8AE; $mantequilla-p: #8A6200; // Innovación y divulgación
+$mantequilla: #FBE8AE; $mantequilla-p: #8A6200; // Más allá del aula
 $ciruela: #EBD3E4;     $ciruela-p: #7B2D63;     // Blog
 $cielo: #D3E7F4;       $cielo-p: #2C628A;       // Cursos Prodigital, libros
 
@@ -96,6 +96,7 @@ img.logo-umh { height: 46px; width: auto; }
 .puertas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin: 1rem 0 3.5rem; }
 .puerta { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: .5rem; min-height: 210px; padding: 2rem; color: $tinta; text-decoration: none; }
 .puertas > p { margin: 0; }
+.puerta > span { position: relative; z-index: 1; }  // el texto, por encima del adorno de la esquina
 .puertas > p > .puerta { height: 100%; }
 .puerta:hover { color: $tinta; outline: 2px solid $tinta; }
 .puerta .kicker { font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
@@ -448,7 +449,7 @@ details.cursos-ediciones > summary { cursor: pointer; font-weight: 700; color: v
 details.acordeon#linea-temporal .tl-wrap { margin: 1rem 0 .6rem; padding: 1rem .8rem .8rem 0; border: 0; border-radius: 0; }
 #linea-temporal .tl-lab { position: sticky; left: 0; z-index: 3; align-self: stretch; display: flex; flex-direction: column; justify-content: center; margin: -.45rem 0; padding: .45rem 0; background: #fff; }
 
-// ---------- Innovación y divulgación ----------
+// ---------- Más allá del aula ----------
 .frase.frase-entrada { font-size: 1.45rem; margin: 0 0 1rem; padding: 0; background: none; }
 .tarjeta.en-marcha h3 { font-size: 1.5rem; }
 .tarjeta.en-marcha .desc, .tarjeta.en-marcha .estado { color: $tinta; }

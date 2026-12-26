@@ -42,7 +42,7 @@ listing:
 ::: {.puertas}
 [[Docencia]{.kicker} [Asignaturas y cursos]{.titulo} [Grado, postgrado, formación continua y del profesorado: estadística e IA, comunicación y formas de enseñar.]{.texto}](docencia/index.qmd){.puerta .docencia}
 
-[[Innovación y divulgación]{.kicker} [Concursos, ferias y proyectos]{.titulo} [Va de Dades!, ferias de ciencia, jornadas, proyectos de innovación docente y materiales en abierto.]{.texto}](innovacion/index.qmd){.puerta .divulgacion}
+[[Más allá del aula]{.kicker} [Divulgación e innovación docente]{.titulo} [Va de Dades!, ferias de ciencia, jornadas, proyectos en equipo y materiales en abierto.]{.texto}](innovacion/index.qmd){.puerta .divulgacion}
 
 [[Investigación]{.kicker} [Líneas, publicaciones y proyectos]{.titulo} [La trayectoria en una línea temporal: métodos bayesianos, medio ambiente, salud, educación e inteligencia artificial.]{.texto}](investigacion/index.qmd){.puerta .investigacion}
 :::
@@ -61,7 +61,7 @@ listing:
 ::: {.seccion-cab style="margin-top: 3.5rem"}
 ## En marcha
 
-[Innovación y divulgación](innovacion/index.qmd) · [Investigación](investigacion/index.qmd)
+[Más allá del aula](innovacion/index.qmd) · [Investigación](investigacion/index.qmd)
 :::
 
 ::: {#proyectos-activos}

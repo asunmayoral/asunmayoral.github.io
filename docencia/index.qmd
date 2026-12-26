@@ -85,7 +85,7 @@ Cada barra es una asignatura o un curso, colocada en los años en que la he impa
 ::: {#doc-bloques}
 :::
 
-Los proyectos de innovación docente y los materiales formativos en abierto están en [Innovación y divulgación](../innovacion/index.qmd#innovacion).
+Los proyectos de innovación docente y los materiales formativos en abierto están en [Más allá del aula](../innovacion/index.qmd#innovacion).
 
 ::: {.blog-caja}
 ## En el blog

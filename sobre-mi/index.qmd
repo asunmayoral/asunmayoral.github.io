@@ -38,7 +38,7 @@ Respecto a mi parte más personal, sigo casada más de 25 años con otro estadí
 - [1994–1997]{.anio} Becaria FPI de la Generalitat Valenciana, en la Universitat de València.
 :::
 
-La organización de ferias, concursos y jornadas está en [Innovación y divulgación](../innovacion/index.qmd).
+La organización de ferias, concursos y jornadas está en [Más allá del aula](../innovacion/index.qmd).
 
 :::
 

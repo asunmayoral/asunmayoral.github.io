@@ -12,7 +12,7 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 | `recursos/recursos.yml` | **Catálogo de recursos.** Una entrada por recurso |
 | `recursos/<tema>/index.qmd` | Páginas propias de recursos alojados aquí (p. ej. `bayesiana/`) |
 | `proyectos/proyectos.yml` | Proyectos y contratos (solo datos; no hay página Proyectos). La `categoria` decide en qué página sale cada uno |
-| `innovacion/index.qmd` | Innovación y divulgación: lo que Asun organiza o prueba fuera del aula. «En marcha» (`innovacion-marcha.ejs`: lo que tiene `estado: Activo`) y tres acordeones (`innovacion-bloques.ejs`): «Concursos, ferias y jornadas» (`#eventos`), «Proyectos de innovación docente» (`#innovacion`) y «Materiales formativos en abierto» (`#materiales`). Todo sale de `proyectos.yml`. `/divulgacion/` redirige aquí |
+| `innovacion/index.qmd` | Más allá del aula (antes «Divulgación»; la carpeta y la dirección siguen siendo `innovacion`): lo que Asun organiza o prueba fuera del aula. «En marcha» (`innovacion-marcha.ejs`: lo que tiene `estado: Activo`) y tres acordeones (`innovacion-bloques.ejs`): «Concursos, ferias y jornadas» (`#eventos`), «Proyectos de innovación docente» (`#innovacion`) y «Materiales formativos en abierto» (`#materiales`). Todo sale de `proyectos.yml`. `/divulgacion/` redirige aquí |
 | `divulgacion/jic/`, `divulgacion/fecitelx/` | Páginas de eventos por ediciones (Jornadas JIC 2017-2018 y FeCiTElx 2015-2018) con sus documentos. Cada edición es un bloque `.edicion` (con chapa redonda `.edicion-chapa` o logotipo apaisado `.con-logo` / `.edicion-logo`), datos en `.edicion-dato` y documentos como enlaces `.perfil`. Sus PDF son la excepción a la regla `*.pdf` de `.gitignore` y se publican por `resources` de `_quarto.yml`; una página nueva de este tipo necesita añadir su carpeta en los dos sitios |
 | `blog/posts/AAAA-MM-DD-slug/index.qmd` | Entradas del Blog; imágenes en la misma carpeta |
 | `investigacion/index.qmd` | Perfil investigador: línea temporal, líneas de trabajo, publicaciones y entradas del blog relacionadas |
@@ -57,14 +57,14 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 
 ### Añadir o actualizar un proyecto
 Entrada en `proyectos/proyectos.yml` (los campos están descritos al principio del fichero).
-- `categoria` decide la página. Criterio (dic. 2026): **si Asun da clase, es Docencia; si lo organiza o lo prueba, es Innovación y divulgación**. No se decide por el tema.
+- `categoria` decide la página. Criterio (dic. 2026): **si Asun da clase, es Docencia; si lo organiza o lo prueba, es Más allá del aula**. No se decide por el tema.
   - `Innovación docente` y `Materiales formativos` → sus acordeones en `innovacion/index.qmd`. `Materiales formativos` son los proyectos de generación de materiales de Unidigital UMH (fondos UE del Plan de Recuperación, 2021-2022): Prodigital (IP), IASAC y Simustat. IA4legos es un programa de cursos y está en Docencia › Formación continua (2023-2025).
   - `Divulgación` (concursos, ferias, jornadas, congresos de estudiantes) → «Concursos, ferias y jornadas» de `innovacion/index.qmd`. Las jornadas de una red de investigación (Outdoor Training, red GESTINFO) van en Investigación.
   - `Investigación` y `Contratos` → `investigacion/index.qmd`, dentro de su `linea` (sin `linea` van a «Otras ayudas»).
   - Un proyecto docente que generó publicaciones lleva además `linea`, `desde` y `hasta` y aparece también en Investigación (ADAS, PIC, TFGi).
-- Regla general: cada cosa tiene **una sola casa** y desde las demás se enlaza, no se duplica. Los cursos sobre comunicación científica son docencia: viven en Docencia, tema «Comunicación y herramientas web», e Innovación y divulgación solo los enlaza.
+- Regla general: cada cosa tiene **una sola casa** y desde las demás se enlaza, no se duplica. Los cursos sobre comunicación científica son docencia: viven en Docencia, tema «Comunicación y herramientas web», y Más allá del aula solo los enlaza.
 - `/proyectos/` redirige a Investigación (`aliases`).
-- `estado: Activo` lo muestra en la portada y, si no es de investigación, destacado en «En marcha» de Innovación y divulgación (sin repetirlo en su acordeón). Si termina, cambia a `Histórico`.
+- `estado: Activo` lo muestra en la portada y, si no es de investigación, destacado en «En marcha» de Más allá del aula (sin repetirlo en su acordeón). Si termina, cambia a `Histórico`.
 - `orden`: año de inicio (ordena de más reciente a más antiguo dentro de cada categoría).
 - Fuente de datos para completar: el CVN de Asun (no se sube nunca al repositorio: contiene datos personales).
 - IP = quien figura como «Director» en el CVN (si es Asun, «IP: A. M. Mayoral»). No se usa otra figura de dirección.
@@ -76,7 +76,7 @@ La página `investigacion/index.qmd` no se edita para añadir contenido: se gene
 - **Proyecto o contrato**: se añade en `proyectos/proyectos.yml`; si lleva `linea`, `desde` y `hasta` sale también en Investigación.
 - Cada línea es un acordeón (`details.acordeon.inv-linea`), cerrado por defecto; se abre al llegar desde la línea temporal.
 - **Líneas** (`clase: linea`): bayes, ambiente, salud, educacion, ia, sociedad. Una línea nueva necesita además su color en `styles/mystat.scss` (clase `.l-<id>`). `activa: true` la prolonga hasta hoy.
-- **Blog**: recuadro «En el blog» (`.blog-caja`) al final de las páginas principales, con las seis entradas más recientes de sus categorías en fichas compactas con miniatura: Investigación (Investigación, Publicación), Innovación y divulgación (Innovación, Divulgación), Docencia (Docencia) y Recursos (Recursos). Cada página tiene su plantilla `_templates/<pagina>-blog.ejs`; las categorías y el número (`slice()`) se cambian ahí. La portada usa las mismas fichas en la franja «Del blog» (`_templates/blog-lista.ejs`, sin filtro; el número es `max-items` en `index.qmd`). Blog y Sobre mí no llevan recuadro.
+- **Blog**: recuadro «En el blog» (`.blog-caja`) al final de las páginas principales, con las seis entradas más recientes de sus categorías en fichas compactas con miniatura: Investigación (Investigación, Publicación), Más allá del aula (Innovación, Divulgación), Docencia (Docencia) y Recursos (Recursos). Cada página tiene su plantilla `_templates/<pagina>-blog.ejs`; las categorías y el número (`slice()`) se cambian ahí. La portada usa las mismas fichas en la franja «Del blog» (`_templates/blog-lista.ejs`, sin filtro; el número es `max-items` en `index.qmd`). Blog y Sobre mí no llevan recuadro.
 - El texto de presentación sale del resumen del CVN; el CVN no se sube nunca (`CVN*.pdf` está en `.gitignore`).
 
 ### Docencia
@@ -102,7 +102,7 @@ La página `docencia/index.qmd` no se edita para añadir contenido: se genera co
 ## Estilo
 - Castellano, tono cercano y claro; primera persona cuando habla Asun.
 - Paleta: fondo crema `#FFFBF2`, tinta `#2F2A36`. Pastel solo para fondos y etiquetas; el texto siempre en tinta o en el tono profundo de cada color:
-  melocotón `#F8D5C2/#A8472A` (Docencia), menta `#CFE9DA/#2F6E50` (Recursos), mantequilla `#FBE8AE/#8A6200` (Innovación y divulgación), ciruela `#EBD3E4/#7B2D63` (Blog), cielo `#D3E7F4/#2C628A` (Investigación, cursos Unidigital-Prodigital).
+  melocotón `#F8D5C2/#A8472A` (Docencia), menta `#CFE9DA/#2F6E50` (Recursos), mantequilla `#FBE8AE/#8A6200` (Más allá del aula), ciruela `#EBD3E4/#7B2D63` (Blog), cielo `#D3E7F4/#2C628A` (Investigación, cursos Unidigital-Prodigital).
 - Tipografías: Fraunces (títulos), Atkinson Hyperlegible (texto), JetBrains Mono (código), Limelight solo en el logotipo.
 - Nada de datos inventados: si falta un dato, se pregunta.
 
