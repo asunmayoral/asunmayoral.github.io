@@ -1,11 +1,11 @@
-# Proyectos y contratos. Ya no hay página Proyectos: cada entrada sale en Innovación y divulgación o en Investigación
+# Proyectos y contratos. Ya no hay página Proyectos: cada entrada sale en Más allá del aula o en Investigación
 # según su `categoria`. Fuente principal: CVN de Asun (completo, dic. 2025) y entradas del blog.
 # Campos:
 #   title        nombre del proyecto
-#   categoria    Divulgación | Innovación docente | Materiales formativos (salen en «Innovación y divulgación»,
+#   categoria    Divulgación | Innovación docente | Materiales formativos (salen en «Más allá del aula»,
 #                cada una en su apartado) · Investigación | Contratos (salen en Investigación)
 #   estado       Activo | Histórico   (los activos salen también en la portada y, si no son de
-#                investigación, destacados en «En marcha» de Innovación y divulgación)
+#                investigación, destacados en «En marcha» de Más allá del aula)
 #   anios        texto con las fechas ("2021-2022", "Desde 2022-23")
 #   orden        número para ordenar dentro de cada categoría (mayor = antes; usa el año de inicio)
 #   linea        (opcional) línea de investigación: bayes | ambiente | salud | educacion | ia | sociedad.

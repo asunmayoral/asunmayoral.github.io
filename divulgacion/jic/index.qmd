@@ -59,4 +59,4 @@ Las jornadas se cerraron con la entrega de los Premios ÓSMOSIS a la excelencia 
 :::
 :::
 
-[Volver a Innovación y divulgación](../../innovacion/index.qmd){.btn-pill .line}
+[Volver a Más allá del aula](../../innovacion/index.qmd){.btn-pill .line}

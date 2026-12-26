@@ -1,8 +1,8 @@
 ---
-title: "Innovación y divulgación"
+title: "Más allá del aula"
 aliases:
   - /divulgacion/
-description: "Lo que organizo o pruebo fuera de mis clases: concursos, ferias y jornadas, proyectos de innovación docente y materiales en abierto."
+description: "Divulgación, innovación docente y materiales en abierto: concursos, ferias, jornadas y proyectos hechos en equipo."
 listing:
   - id: inno-marcha
     contents: ../proyectos/proyectos.yml
@@ -21,7 +21,7 @@ listing:
 ---
 
 ::: {.frase .frase-entrada}
-Ya no quiero innovar. Solo mejorar, con retos día a día y entusiasmo siempre.
+Aprender para mejorar, curso a curso, iniciativa a iniciativa.
 :::
 
 Entre 2007 y 2019 trabajé en innovación como vicerrectora adjunta, vinculada a distintos vicerrectorados de la UMH. Varias de las iniciativas de esta página nacieron en esa etapa, y todas son trabajo de equipo.
