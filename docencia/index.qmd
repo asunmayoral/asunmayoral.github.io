@@ -38,7 +38,7 @@ listing:
 
 ## Cursos y formación
 
-Lo que imparto, y he impartido, a profesorado, profesionales y estudiantes de postgrado. Los botones muestran solo los cursos de un tema.
+Lo que imparto, y he impartido, a profesorado, profesionales y estudiantes de postgrado. Pulsa en cada apartado para desplegarlo; los botones muestran solo los cursos de un tema.
 
 ::: {#doc-cursos}
 :::

@@ -17,7 +17,7 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 | `blog/posts/AAAA-MM-DD-slug/index.qmd` | Entradas del Blog; imágenes en la misma carpeta |
 | `investigacion/index.qmd` | Perfil investigador: línea temporal, líneas de trabajo, publicaciones y entradas del blog relacionadas |
 | `investigacion/investigacion.yml` | Líneas, etapas profesionales, publicaciones y tesis (los proyectos salen de `proyectos/proyectos.yml`) |
-| `docencia/index.qmd` | Docencia (solo clases): «Este curso» (tarjetas), «Cursos y formación» (un acordeón abierto por público: profesorado, continua, máster y doctorado; con botones por tema), «Cursos en abierto» (Prodigital, Simustat e IASAC: materiales de su autoría que no ha impartido; tarjetas escritas en el qmd) y «Trayectoria docente» (acordeones: línea temporal, grado y licenciatura, trabajos dirigidos) |
+| `docencia/index.qmd` | Docencia (solo clases): «Este curso» (tarjetas), «Cursos y formación» (un acordeón por público: profesorado, continua, máster y doctorado; con botones por tema), «Cursos en abierto» (Prodigital, Simustat e IASAC: materiales de su autoría que no ha impartido; tarjetas escritas en el qmd) y «Trayectoria docente» (acordeones: línea temporal, grado y licenciatura, trabajos dirigidos) |
 | `docencia/docencia.yml` | Asignaturas, cursos y trabajos dirigidos (una entrada por cada uno) |
 | `sobre-mi/` | Página fija (contacto y perfiles) |
 | `404.qmd` | Página de «no encontrada» |
@@ -98,6 +98,7 @@ La página `docencia/index.qmd` no se edita para añadir contenido: se genera co
 - `corto` es el nombre abreviado de la barra; `id` fija el ancla si otra página enlaza a la entrada (`comunicacion-cientifica` y `comunicacion-web`).
 - El orden de las listas es automático (en curso primero; luego de lo más reciente a lo más antiguo).
 - Los proyectos de innovación, los materiales formativos y la organización de eventos no van en Docencia: están en `mas-alla-del-aula/index.qmd`.
+- **Todos los desplegables de la web están cerrados por defecto** (decisión de Asun, dic. 2026): no usar `open` en `<details>`. Solo se abren al pulsarlos, al llegar por un enlace a su contenido o al filtrar o buscar.
 - El script `_templates/acordeon.html` (incluido en todas las páginas desde `_quarto.yml`) abre el acordeón al que apunta un enlace `#ancla`.
 
 ## Estilo

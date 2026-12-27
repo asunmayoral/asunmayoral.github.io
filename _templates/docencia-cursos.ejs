@@ -1,6 +1,7 @@
 <%
 // «Cursos y formación» de Docencia: entradas de docencia.yml con bloque profesorado, continua o postgrado.
-// Un acordeón abierto por público (lista `grupos`) y, encima, botones que filtran por el campo `temas`.
+// Un acordeón cerrado por público (lista `grupos`) y, encima, botones que filtran por el campo `temas` y abren los
+// acordeones con cursos de ese tema; «Todos» los vuelve a cerrar.
 // Enlaces directos a un tema: docencia/index.html#tema-datos | #tema-comunicacion | #tema-metodologia
 const HOY = new Date().getFullYear();
 const slug = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
@@ -31,7 +32,7 @@ const periodo = (xs) => Math.min(...xs.map(i => Number(i.desde))) + '–' + (xs.
 </div>
 <p class="visually-hidden" id="cursos-n" aria-live="polite"></p>
 <% for (const g of grupos) { if (!g.xs.length) continue; %>
-<details class="acordeon curso-grupo d-<%= g.id %>" id="<%= g.id %>" open>
+<details class="acordeon curso-grupo d-<%= g.id %>" id="<%= g.id %>">
 <summary><span class="inv-sum"><span><%= g.title %></span><span class="inv-resumen"><span class="grupo-n"><%= g.xs.length %></span> en total · <%= periodo(g.xs) %></span></span></summary>
 <% if (g.intro) { %><p class="grupo-intro"><%= g.intro %></p><% } %>
 <% for (const i of g.xs) { %>
@@ -63,7 +64,10 @@ if (tema && n) g.open = true;
 });
 document.getElementById('cursos-n').textContent = filas.filter(f => !f.hidden).length + ' cursos';
 }
-chips.forEach(c => c.addEventListener('click', () => filtrar(c.dataset.tema)));
+chips.forEach(c => c.addEventListener('click', () => {
+filtrar(c.dataset.tema);
+if (!c.dataset.tema) grupos.forEach(g => { g.open = false; });
+}));
 // Un enlace a un tema lo filtra; un enlace a algo que el filtro esconde lo vuelve a mostrar
 function mostrar(id) {
 const el = id && document.getElementById(id);

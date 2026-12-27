@@ -26,7 +26,7 @@ const bloques = [
 ];
 %>
 <% for (const b of bloques) { const partes = b.partes || [b]; if (!partes.some(p => p.xs.length)) continue; %>
-<details class="acordeon proyectos m-<%= b.id %>" id="<%= b.id %>"<%= b.abierto ? ' open' : '' %>>
+<details class="acordeon proyectos m-<%= b.id %>" id="<%= b.id %>">
 <summary><%= b.title %></summary>
 <% for (const p of partes) { %>
 <% if (p.t) { %><h3><%= p.t %></h3><% } %>

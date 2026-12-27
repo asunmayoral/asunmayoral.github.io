@@ -20,7 +20,7 @@ const bloques = [
 ];
 %>
 <% for (const b of bloques) { %>
-<details class="acordeon d-<%= b.id %>" id="<%= b.id %>"<%= b.abierto ? ' open' : '' %>>
+<details class="acordeon d-<%= b.id %>" id="<%= b.id %>">
 <summary><%= b.title %></summary>
 <% for (const p of b.partes) { %>
 <% if (p.t) { %><h3><%= p.t %></h3><% } %>
