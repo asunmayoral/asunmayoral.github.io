@@ -6,7 +6,7 @@ image: jic2018/jic2018_banner.png
 
 Las Jornadas de Innovación Colaborativa (JIC) reunieron en el Campus de Elche de la UMH a profesorado de Primaria, Secundaria, Formación Profesional y Universidad para contar lo que estaba probando en sus aulas y buscar con quién emprender proyectos nuevos. Las organizó el Vicerrectorado de Investigación e Innovación de la UMH, y yo me ocupé de su organización como vicerrectora adjunta de Innovación Tecnológica.
 
-En las dos ediciones se presentaron, entre otros, los proyectos financiados por los programas de innovación de la UMH: **ÓSMOSIS**, que apoyaba a docentes no universitarios con la colaboración de profesorado y estudiantes de la UMH y el uso de sus instalaciones, y **PIEU**, para la innovación en los grados y másteres de la universidad. En cada edición se entregaron los Premios ÓSMOSIS a las mejores prácticas.
+En las dos ediciones se presentaron, entre otros, los proyectos financiados por los programas de innovación de la UMH que lanzamos: **ÓSMOSIS**, que apoyaba a docentes no universitarios en sus proyectos de innovación, ofreciéndoles colaboración de profesorado y estudiantado de la UMH y el uso de sus instalaciones, y **PIEU**, para la innovación en los grados y másteres de la universidad. En cada edición se entregaron los Premios ÓSMOSIS a las mejores prácticas.
 
 Esta página guarda la documentación de las dos ediciones para que cualquiera pueda consultar lo que se hizo allí.
 
