@@ -36,11 +36,3 @@ const esUrl = (u) => u && /^(https?:|\/)/.test(u);
 <% } %>
 </details>
 <% } %>
-<% const otros = items.filter(p => (p.categoria === 'Investigación' || p.categoria === 'Contratos') && !p.linea).sort((a, b) => Number(b.orden) - Number(a.orden)); if (otros.length) { %>
-<details class="acordeon inv-linea l-otros" id="linea-otros">
-<summary><span class="inv-sum"><span class="inv-tit">Otras ayudas</span><span class="inv-resumen"><%= otros.length %> sin línea asignada</span></span></summary>
-<ul class="inv-lista">
-<% for (const q of otros) { %><li id="pro-<%= slug(q.title) %>"><span class="anio"><%= q.anios %></span> <strong><%= q.title %></strong>. <%= q.description %><% if (q.papel || q.financiacion) { %> <span class="pie"><%= [q.papel, q.financiacion].filter(Boolean).join(' · ') %></span><% } %></li>
-<% } %></ul>
-</details>
-<% } %>

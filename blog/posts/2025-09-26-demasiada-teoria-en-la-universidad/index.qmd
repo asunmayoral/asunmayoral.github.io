@@ -1,0 +1,16 @@
+---
+title: "¿Demasiada teoría en la universidad?"
+date: 2025-09-26
+categories: [Docencia, IA, Opinión]
+description: "Una reflexión sobre aprender haciendo, aprender pensando y lo que la IA cambia en clase."
+---
+
+Me ha gustado mucho la reflexión de Nacho Meneses en El País sobre la universidad, sus fórmulas y la IA: [«¿Hay demasiada teoría en la universidad? El reto de pasar del monólogo a la participación en la era de la IA»](https://elpais.com/economia/formacion/2025-09-25/hay-demasiada-teoria-en-la-universidad-el-reto-de-pasar-del-monologo-a-la-participacion-en-la-era-de-la-ia.html).
+
+Como docente llevo muchos años en la onda del **«aprender haciendo»** y el **«aprender pensando»**, y creo sinceramente que las herramientas actuales no obstaculizan el aprendizaje si el enfoque es el adecuado.
+
+¿Que es un reto para los docentes? Totalmente de acuerdo. ¿Que es una oportunidad para los discentes? También. ¿Que es complicado el equilibrio? Pues sí. Pero con motivación de docentes y discentes por el aprendizaje (¡de ambos!), los recursos de hoy son una verdadera oportunidad para llegar más allá de lo que hemos podido llegar nunca antes en nuestras clases.
+
+::: {.aviso-migrada}
+Publicado originalmente [en LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7377270596784529408/) el 26/9/2025.
+:::

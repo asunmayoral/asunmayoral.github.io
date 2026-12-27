@@ -1,59 +1,22 @@
 <%
-// Acordeones de «Trayectoria docente»: grado y licenciaturas, y trabajos dirigidos.
-// Datos: docencia/docencia.yml y docencia/trabajos.yml. Los cursos de postgrado, formación continua y profesorado
-// salen en docencia-cursos.ejs; la innovación docente, en mas-alla-del-aula/index.qmd.
+// Docencia: acordeones «Grado y licenciaturas» (agrupado por titulación a partir de `detalle`) y «Trabajos fin de grado».
+// Datos: docencia/docencia.yml y docencia/trabajos.yml. De los TFM solo se da el total.
 const HOY = new Date().getFullYear();
-const slug = (t) => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
-const actual = (i) => !i.hasta || Number(i.hasta) > HOY;
-const fin = (i) => i.hasta ? Number(i.hasta) : 9999;
-const orden = (a, b) => (actual(b) - actual(a)) || (fin(b) - fin(a)) || (Number(a.desde) - Number(b.desde));
-const de = (b) => items.filter(i => i.bloque === b).sort(orden);
+const tit = (i) => String(i.detalle || '').split('. ')[0].split(',')[0];
+const reg = items.filter(i => i.bloque === 'grado' || i.bloque === 'licenciatura');
+const act = (i) => !i.hasta || Number(i.hasta) > HOY;
+const tits = [...new Set(reg.map(tit))].map(t => { const xs = reg.filter(i => tit(i) === t).sort((a, b) => b.desde - a.desde); const seg = []; for (const i of [...xs].reverse()) { const h = i.hasta ? Number(i.hasta) : 9999, u = seg[seg.length - 1]; if (u && Number(i.desde) <= u[1] + 1) u[1] = Math.max(u[1], h); else seg.push([Number(i.desde), h]); } const per = seg.map(u => u[1] === 9999 ? 'Desde ' + u[0] : u[0] + '–' + u[1]).join(' y '); return { t, per, ini: Math.min(...xs.map(i => Number(i.desde))), fin: xs.some(act) ? 9999 : Math.max(...xs.map(i => Number(i.hasta))), xs: [...new Set(xs.map(i => i.title))] }; }).sort((a, b) => b.fin - a.fin || b.ini - a.ini);
 const tfg = items.filter(i => i.clase === 'tfg').sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
 const tfm = items.filter(i => i.clase === 'tfm');
-const cursosTfm = [...new Set(tfm.map(i => i.curso))].sort().reverse();
-const esps = Object.entries(tfm.reduce((m, i) => (m[i.especialidad] = (m[i.especialidad] || 0) + 1, m), {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-const aniosTodos = items.filter(i => i.bloque === 'direccion').map(i => Number(i.desde));
-const anios = (i) => i.anios || (i.hasta ? (Number(i.hasta) === Number(i.desde) ? String(i.desde) : i.desde + '–' + i.hasta) : i.desde + '–');
-const bloques = [
-  { id: 'grado', title: 'Asignaturas de grado y licenciatura', partes: [{ t: 'Grado', xs: de('grado') }, { t: 'Licenciaturas y diplomaturas', xs: de('licenciatura') }] },
-  { id: 'direccion', title: 'Dirección de trabajos fin de estudios', trabajos: true, partes: [] }
-];
 %>
-<% for (const b of bloques) { %>
-<details class="acordeon d-<%= b.id %>" id="<%= b.id %>">
-<summary><%= b.title %></summary>
-<% for (const p of b.partes) { %>
-<% if (p.t) { %><h3><%= p.t %></h3><% } %>
-<% for (const i of (p.xs || [])) { %>
-<div class="asig" id="<%= i.id || ('doc-' + i.desde + '-' + slug(i.title)) %>">
-<p><span class="anio"><%= anios(i) %></span> <% if (actual(i) && i.bloque !== 'direccion') { %><span class="tag t-activo">En curso</span> <% } %><strong><%= i.title %></strong><% if (i.detalle) { %>. <%= i.detalle %><% } %><% if (i.estudiante) { %> de <%= i.estudiante %><% } %><% if (i.calificacion) { %> (<%= i.calificacion %>)<% } %>.<% if (i.repositorio) { %> · <a href="<%- i.repositorio %>">repositorio</a><% } %><% for (const e of (i.enlaces || []).filter(e => e.url)) { %> · <a href="<%- e.url %>"><%= e.texto %></a><% } %></p>
-<% if (i.cursos && i.cursos.length) { %><ul class="detalle"><% for (const c of i.cursos) { %><li><%= c.anio %> · <%= c.title %><% if (c.horas) { %> (<%= c.horas %>)<% } %></li><% } %></ul><% } %>
-<% if (i.ediciones && i.ediciones.length) { %><div class="ediciones"><table class="table"><thead><tr><th>Año</th><th>Programa de doctorado</th><th>Doctorado espejo</th></tr></thead><tbody><% for (const e of i.ediciones) { %><tr><td><%= e.anio %></td><td><%= e.programa %></td><td><%- e.universidad %></td></tr><% } %></tbody></table></div><% } %>
-</div>
-<% } %>
-<% } %>
-<% if (b.trabajos) { %>
-<p class="inv-cifras"><span><strong><%= tfg.length %></strong> TFG</span><span><strong><%= tfm.length %></strong> TFM</span><span><strong><%= Math.min(...aniosTodos) %>–<%= Math.max(...aniosTodos) %></strong></span></p>
-<h3>Trabajos fin de grado</h3>
-<% for (const tit of [...new Set(tfg.map(i => i.titulacion || ''))]) { %>
-<% if (tit) { %><h4 class="tf-titulacion"><%= tit %> <span class="pie">(<%= tfg.filter(i => (i.titulacion || '') === tit).length %>)</span></h4><% } %>
-<% for (const i of tfg.filter(i => (i.titulacion || '') === tit)) { %>
-<div class="asig" id="doc-<%= i.desde %>-<%= slug(i.title) %>">
-<p><span class="anio"><%= i.curso %></span> <strong><%= i.title %></strong>. <%= i.estudiante %><% if (i.codirigido) { %> (codirección)<% } %>.<% if (i.repositorio) { %> · <a href="<%- i.repositorio %>">repositorio</a><% } %></p>
-</div>
-<% } %>
-<% } %>
-<h3>Trabajos fin de máster</h3>
-<p>Los <%= tfm.length %> TFM son del Máster Universitario en Formación del Profesorado de ESO y Bachillerato, FP y Enseñanzas de Idiomas (UMH), entre los cursos <%= cursosTfm[cursosTfm.length - 1] %> y <%= cursosTfm[0] %>. Todos son programaciones didácticas, el tipo de trabajo que pedía el máster como TFM.</p>
-<table class="table tfm-esp"><thead><tr><th>Especialidad</th><th>TFM</th></tr></thead><tbody><% for (const [e, k] of esps) { %><tr><td><%= e %></td><td><%= k %></td></tr><% } %></tbody></table>
-<details class="tfm-lista">
-<summary>Ver los <%= tfm.length %> títulos, por curso</summary>
-<% for (const c of cursosTfm) { const ts = tfm.filter(i => i.curso === c); %>
-<h4 id="tfm-<%= c.replace('/', '-') %>"><%= c %> <span class="pie">(<%= ts.length %>)</span></h4>
-<ul><% for (const i of ts) { %><li><%= i.title %><% if (i.estudiante) { %>. <span class="tf-autor"><%= i.estudiante %></span><% } %></li><% } %></ul>
+<details class="acordeon d-grado" id="grado">
+<summary><span class="inv-sum"><span>Grado y licenciaturas</span><span class="inv-resumen"><%= tits.length %> titulaciones · 1997–hoy</span></span></summary>
+<% for (const x of tits) { %><div class="asig"><p><span class="anio"><%= x.per %></span> <strong><%= x.t %></strong>. <%= x.xs.join(', ') %>.</p></div>
 <% } %>
 </details>
-<p>Las tesis doctorales que he dirigido están en <a href="../investigacion/index.html">Investigación</a>, dentro de su línea de trabajo.</p>
+<details class="acordeon d-direccion" id="direccion">
+<summary><span class="inv-sum"><span>Trabajos fin de grado</span><span class="inv-resumen">Temas que he dirigido, por si buscas ideas</span></span></summary>
+<% for (const i of tfg) { %><div class="asig"><p><span class="anio"><%= i.curso %></span> <strong><%= i.title %></strong>. <%= i.estudiante %><% if (i.codirigido) { %> (codirección)<% } %>.</p></div>
 <% } %>
+<p class="grupo-intro">Entre 2012 y 2020 dirigí también <%= tfm.length %> trabajos fin de máster en el Máster de Formación del Profesorado. Las tesis doctorales están en <a href="../investigacion/index.html">Investigación</a>.</p>
 </details>
-<% } %>

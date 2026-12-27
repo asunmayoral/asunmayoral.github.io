@@ -48,7 +48,7 @@ Pulsa en cada apartado para desplegarlo.
 ::: {#inno-etapa}
 :::
 
-Los cursos de comunicación científica, herramientas web y metodologías activas que imparto son docencia y están en [Docencia](../docencia/index.qmd#tema-comunicacion). Los materiales para usar en clase, en [Recursos](../recursos/index.qmd).
+Los cursos de comunicación científica, herramientas web y metodologías activas que imparto son docencia y están en [Docencia](../docencia/index.qmd#de-un-vistazo). Los materiales para usar en clase, en [Recursos](../recursos/index.qmd).
 
 ::: {.blog-caja}
 ## En el blog

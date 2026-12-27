@@ -18,5 +18,9 @@ listing:
   fields: [image, date, title, description, categories]
 ---
 
+Últimamente publico sobre todo en LinkedIn: allí están las novedades más recientes.
+
+[<i class="bi bi-linkedin" aria-hidden="true" style="margin-right:.5rem"></i>Sígueme en LinkedIn](https://www.linkedin.com/in/asunmayoral/){.btn-pill .line}
+
 Las entradas con la categoría *Investigación* o *Publicación* se recogen también, junto a las publicaciones y los proyectos, en [Investigación](../investigacion/index.qmd).
 

@@ -180,8 +180,10 @@
   linea: educacion
   desde: 2020
   hasta: 2020
-  description: "Desarrollando innovación, metodologías activas y competencias transversales en el Máster de Profesorado."
+  description: "Una actividad común a cinco asignaturas del Máster de Formación del Profesorado de la UMH, en la que participaron 405 estudiantes. En equipos de tres o cuatro personas de especialidades distintas, diseñaban un proyecto didáctico para la ESO que uniera sus materias, con recursos digitales, y resolvían un conflicto de aula y un caso de necesidades educativas específicas. Contaba el 20 % de la nota de cada asignatura, y la mitad de esa calificación la ponían los propios compañeros de equipo."
   financiacion: "UMH, PIEU/2019/04"
+  mas: https://doi.org/10.4067/S0718-07052023000100343
+  mas_texto: "Artículo sobre la experiencia (2023)"
 
 - title: "Proyectos ÓSMOSIS con centros de Secundaria"
   categoria: Innovación docente
@@ -381,15 +383,6 @@
   description: "Proyecto de investigación metodológica."
   papel: "IP: J. Morales"
   financiacion: "Conselleria de Cultura, Educación y Ciencia, INV00-01-22"
-
-- title: "Ayuda a infraestructura de material científico"
-  categoria: Investigación
-  estado: Histórico
-  anios: "1999"
-  orden: 1999
-  description: "Ayuda a infraestructura por departamentos con cargo a fondos FEDER."
-  papel: "IP: J. Morales"
-  financiacion: "Fondos FEDER"
 
 - title: "Cátedra de Transformación del Modelo Económico"
   categoria: Investigación

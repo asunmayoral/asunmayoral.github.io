@@ -22,8 +22,16 @@
   orden: 1
   title: "Programas de innovación docente"
   texto: "Organización de las convocatorias anuales para profesorado de la UMH: proyectos de innovación y mejora docente, INNOVA+ y, desde el curso 2016-17, PIEU."
+
+- grupo: apoyar
+  orden: 1.5
+  anios: "2018"
+  title: "Monográfico Innovación UMH 2017"
+  path: https://editorial.umh.es/2018/11/06/monografico-innovacion-umh-2017/
+  texto: "Libro que recoge experiencias del profesorado en los programas PIEU y ÓSMOSIS del curso 2016-17 y en convocatorias anteriores. Lo edité con J. Morales, J. A. Pérez-Juan y P. Robles, en la Editorial UMH."
   enlaces:
-    - {texto: "Monográfico de Innovación UMH 2017", url: "/blog/posts/2018-12-12-monografico-de-innovacion-umh-2017/index.html"}
+    - {texto: "Copia en PDF", url: "/files/libros/monografico-innovacion-umh-2017.pdf"}
+    - {texto: "Entrada del blog", url: "/blog/posts/2018-12-12-monografico-de-innovacion-umh-2017/index.html"}
 
 - grupo: apoyar
   orden: 2

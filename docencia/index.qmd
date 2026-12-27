@@ -11,10 +11,7 @@ listing:
     template: ../_templates/docencia-cursos.ejs
     page-size: 500
   - id: doc-tiempo
-    contents:
-      - docencia.yml
-      - trabajos.yml
-      - ../investigacion/investigacion.yml
+    contents: docencia.yml
     template: ../_templates/docencia-tiempo.ejs
     page-size: 500
   - id: doc-bloques
@@ -36,56 +33,22 @@ listing:
 ::: {#imparto}
 :::
 
-## Cursos y formación
+## De un vistazo
 
-Lo que imparto, y he impartido, a profesorado, profesionales y estudiantes de postgrado. Pulsa en cada apartado para desplegarlo; los botones muestran solo los cursos de un tema.
-
-::: {#doc-cursos}
-:::
-
-## Cursos en abierto, para seguir por tu cuenta
-
-Los preparamos en equipo en [Unidigital UMH](../mas-alla-del-aula/index.qmd#materiales), con fondos europeos de recuperación: fui la responsable en la UMH de Prodigital y colaboré en Simustat e IASAC. No son cursos que yo haya impartido, sino materiales libres para aprender a tu ritmo o usar en clase.
-
-```{=html}
-<div class="tarjetas cursos-abiertos">
-<div class="tarjeta">
-<span class="pie">Prodigital · competencia digital</span>
-<h3><a href="../blog/posts/2026-11-07-cursos-unidigital-prodigital/index.html">Competencia digital, ciudadana y docente</a></h3>
-<p class="desc">Siete cursos cortos y 37 módulos, con PDF, vídeo y cuestionario, para comunicar, buscar, crear y compartir contenidos.</p>
-</div>
-<div class="tarjeta">
-<span class="pie">Simustat · estadística con Python</span>
-<h3><a href="https://unidigitalsimustat.umh.es/contenidos/">Python, datos, probabilidad e inferencia</a></h3>
-<p class="desc">Cuadernos de Google Colab para clases de 60 a 90 minutos, con un reto de análisis de datos al final de cada unidad.</p>
-</div>
-<div class="tarjeta">
-<span class="pie">IASAC · inteligencia artificial</span>
-<h3>Machine Learning y Deep Learning con Python</h3>
-<p class="desc">Dos cursos en cuadernos Jupyter: aprendizaje automático con Scikit-learn y redes neuronales con Keras y Hugging Face.</p>
-<p><a href="https://unidigitaliasac.unizar.es/ficha/librerias-machine-learning-nivel-intermedio">Machine Learning</a> · <a href="https://unidigitaliasac.unizar.es/ficha/librerias-de-deep-learning">Deep Learning</a></p>
-</div>
-</div>
-```
-
-## Trayectoria docente
-
-Las clases que he dado desde 1997. Pulsa en cada apartado para desplegarlo.
-
-<details class="acordeon d-innovacion" id="linea-temporal">
-<summary>Línea temporal</summary>
-
-Cada barra es una asignatura o un curso, colocada en los años en que la he impartido; las de tono fuerte siguen en marcha. Al pulsar en una barra se abre su ficha.
+Doy clase en la universidad desde 1997. Las barras de tono fuerte siguen en marcha; al pulsar en una se abre su apartado.
 
 ::: {#doc-tiempo}
 :::
 
-</details>
+## Con más detalle
+
+::: {#doc-cursos}
+:::
 
 ::: {#doc-bloques}
 :::
 
-Los proyectos de innovación docente y los materiales formativos en abierto están en [Más allá del aula](../mas-alla-del-aula/index.qmd#innovacion).
+Si prefieres aprender por tu cuenta, hay cursos en abierto de [competencia digital](../blog/posts/2026-11-07-cursos-unidigital-prodigital/index.qmd), [estadística con Python](https://unidigitalsimustat.umh.es/contenidos/) e [inteligencia artificial](https://unidigitaliasac.unizar.es/ficha/librerias-machine-learning-nivel-intermedio). Los proyectos de innovación docente están en [Más allá del aula](../mas-alla-del-aula/index.qmd#innovacion) y los materiales, en [Recursos](../recursos/index.qmd).
 
 ::: {.blog-caja}
 ## En el blog

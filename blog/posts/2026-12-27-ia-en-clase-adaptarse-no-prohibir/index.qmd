@@ -1,0 +1,28 @@
+---
+title: "La IA en clase: adaptarse, no prohibir"
+date: 2026-12-27
+categories: [Docencia, IA, Opinión]
+description: "Lo que he ido comentando en LinkedIn sobre la inteligencia artificial en la enseñanza, reunido en un solo sitio."
+---
+
+Entre 2025 y 2026 he ido compartiendo en LinkedIn textos de otras personas sobre la inteligencia artificial en la enseñanza. Al repasar lo que escribía al compartirlos, veo que la idea se repite: con IA se puede aprender más y mejor, **si uno está dispuesto a pensar y a cuestionar**. Aquí reúno esos comentarios, junto a los textos que los provocaron.
+
+## Aceptar y adaptarse
+
+En octubre de 2025, la rectora de la Universidad de Oxford, Irene Tracey, habló de la IA en su [discurso anual](https://www.ox.ac.uk/news/2025-10-07-vice-chancellors-oration-2025) y defendió seguir en primera línea, pero sin descuidar la enseñanza cercana ni dejar que el algoritmo piense por el estudiante. Me resultó [confortador](https://www.linkedin.com/feed/update/urn:li:activity:7383507805313335296/) que desde algunas de las universidades más reconocidas del mundo se lance un mensaje de aceptación y adaptación, y no de exclusión o prohibición.
+
+## Escuchar a los estudiantes
+
+El [manifiesto de los estudiantes de la London School of Economics](https://info.lse.ac.uk/staff/divisions/Eden-Centre/Assets-EC/Documents/PKU-LSE-Conf-April-2025/LSE-PKU-Student-Manifesto.pdf) sobre la evaluación en la era de la IA me pareció [magnífico](https://www.linkedin.com/feed/update/urn:li:activity:7326647648642334721/) para pensar cómo integrarla en nuestra práctica docente. Es un reto impresionante, pero creo sinceramente que es lo razonable y que hay que emprenderlo ya. Son pocas páginas y merece la pena leerlo entero.
+
+## Que la máquina no resuelva por nosotros
+
+Hay muchas cosas que podemos aprovechar en la formación universitaria. [No se trata de que las máquinas resuelvan](https://www.linkedin.com/feed/update/urn:li:activity:7383044837807304704/), sino de que aprovechemos toda la información que nos proporcionan para ampliar nuestra visión y aprender más.
+
+En la misma línea va la [propuesta de Néstor Ecarri](https://www.linkedin.com/feed/update/urn:li:share:7510278931002871808/) para integrar la IA con criterio en el aula, [que comparto](https://www.linkedin.com/feed/update/urn:li:activity:7510598108574117888/).
+
+## Y los docentes, a seguir aprendiendo
+
+El gran reto es [seguir aportando valor como docentes](https://www.linkedin.com/feed/update/urn:li:activity:7317790397907263489/). Es más imprescindible que nunca actualizarse y utilizar los recursos que ya usa nuestro alumnado… y algunos que no. En un oficio como el nuestro, la formación y la innovación [cobran aún más valor](https://www.linkedin.com/feed/update/urn:li:activity:7317792487140470785/).
+
+Sobre esto mismo escribí también en [¿Demasiada teoría en la universidad?](../2025-09-26-demasiada-teoria-en-la-universidad/index.qmd)

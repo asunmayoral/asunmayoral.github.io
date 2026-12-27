@@ -1,5 +1,5 @@
 # Docencia. Una entrada por asignatura, curso o trabajo dirigido. De aquí salen las tarjetas de
-# «Este curso», la lista de cursos y formación, la línea temporal y los acordeones de docencia/index.qmd.
+# «Este curso», la línea temporal «De un vistazo» y los acordeones de docencia/index.qmd.
 # (Los proyectos de innovación y los materiales formativos no son docencia: están en mas-alla-del-aula/index.qmd.)
 # Grado, licenciaturas y másteres de la UMH: confirmados por Asun a partir del CVN de docencia (nov. 2026).
 # Los TFG y TFM dirigidos NO van aquí: salen de docencia/trabajos.yml, que genera scripts/trabajos_desde_excel.py
@@ -8,8 +8,9 @@
 # Campos:
 #   title      nombre de la asignatura o curso (o título del trabajo dirigido)
 #   bloque     grado | licenciatura | postgrado | continua | profesorado
-#   temas      (postgrado, continua y profesorado) lista: datos | comunicacion | metodologia. Decide con qué botones
-#              sale en «Cursos y formación». Puede llevar más de uno
+#   breve      (opcional) true = no sale en la lista ni en la línea temporal; lo resume la frase `nota` de su grupo
+#              en _templates/docencia-cursos.ejs. Para volver a mostrarlo, se quita la línea
+#   temas      (postgrado, continua y profesorado) lista: datos | comunicacion | metodologia. Informativo: ya no se muestra
 #   desde      año de inicio (número)
 #   hasta      año final (número). Sin `hasta` = se sigue impartiendo: sale destacada y con la etiqueta «En curso»
 #   anios      (opcional) texto de años si no vale el automático «desde–hasta»
@@ -236,6 +237,7 @@
     - {texto: "vídeos", url: "https://www.youtube.com/playlist?list=PLClKgnzRFYe5hwY17dxjRB_pJAeG4SqUF"}
 
 - title: "Practicum I y II"
+  breve: true
   bloque: postgrado
   temas: [metodologia]
   desde: 2010
@@ -310,6 +312,7 @@
     - {anio: 2024, title: "Python Machine Learning", horas: "30 h"}
 
 - title: "Innovación tecnológica en la gestión"
+  breve: true
   bloque: continua
   temas: [comunicacion]
   desde: 2016
@@ -318,6 +321,7 @@
   detalle: "Plan de Formación del personal de administración y servicios, UMH. Módulo 1, 20 h"
 
 - title: "Recursos web para la administración: Google Apps"
+  breve: true
   bloque: continua
   temas: [comunicacion]
   desde: 2011
@@ -355,6 +359,7 @@
     - {texto: "entrada del blog", url: "/blog/posts/2021-03-20-estrategias-activas-para-la-educacion-en-ods-gamificacion-y-escape-roo/index.html"}
 
 - title: "Crea tu videocurso"
+  breve: true
   bloque: profesorado
   temas: [comunicacion]
   desde: 2018
@@ -362,6 +367,7 @@
   detalle: "CEFIRE de Elche. 20 h"
 
 - title: "Recursos web para la coordinación en orientación en IES de Elche: la web OrientaElx"
+  breve: true
   bloque: profesorado
   temas: [comunicacion]
   desde: 2018
@@ -370,6 +376,7 @@
   detalle: "CEFIRE de Elche. 4 h"
 
 - title: "Optimización del diseño experimental"
+  breve: true
   bloque: profesorado
   temas: [datos]
   desde: 2017
@@ -378,6 +385,7 @@
   detalle: "Programa de Innovación Docente y Excelencia Educativa, UMH. Taller de 6 h"
 
 - title: "Aprendizaje móvil"
+  breve: true
   bloque: profesorado
   temas: [comunicacion, metodologia]
   desde: 2016
@@ -387,6 +395,7 @@
     - {texto: "recopilatorio", url: "https://www.symbaloo.com/mix/mobilelearning7"}
 
 - title: "Recursos y herramientas web para orientación educativa"
+  breve: true
   bloque: profesorado
   temas: [comunicacion]
   desde: 2016
@@ -395,6 +404,7 @@
   detalle: "CEFIRE de Alicante. 6 h, en un seminario para departamentos de orientación"
 
 - title: "La planificación de la enseñanza universitaria"
+  breve: true
   bloque: profesorado
   temas: [metodologia]
   desde: 2014
@@ -403,6 +413,7 @@
   detalle: "Escuela Internacional de Protocolo. 4 h; guía docente UMH y recursos web para la enseñanza semipresencial y a distancia"
 
 - title: "Recursos web para la docencia"
+  breve: true
   bloque: profesorado
   temas: [comunicacion, metodologia]
   desde: 2012
@@ -411,6 +422,7 @@
   detalle: "Formación del profesorado, UMH. Niveles básico y avanzado, 15 h cada uno; tres ediciones"
 
 - title: "Recursos web para semipresencialidad"
+  breve: true
   bloque: profesorado
   temas: [comunicacion, metodologia]
   desde: 2012
@@ -419,6 +431,7 @@
   detalle: "Formación del profesorado, UMH. 4 h"
 
 - title: "Sacar el máximo provecho a tus datos: la Estadística Bayesiana"
+  breve: true
   bloque: profesorado
   temas: [datos]
   desde: 2006

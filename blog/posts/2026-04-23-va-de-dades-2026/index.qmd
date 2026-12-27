@@ -1,0 +1,23 @@
+---
+title: "Va de Dades! 2026: 35 proyectos y un curso para el profesorado"
+date: 2026-04-23
+categories: [Divulgación, Docencia, Estadística, IA]
+image: va-de-dades-logo.webp
+description: "Cuenta atrás para la final del concurso y arranque del curso con el CEFIRE de Gandía sobre IA generativa y estadística."
+---
+
+Ya hemos iniciado la cuenta atrás para el [Va de Dades!](https://vadedades.umh.es/) 2026. Estamos contentísimos de haber conseguido una mayor difusión del Concurso Valenciano de Estadística para la Ciencia de Datos y haber recibido **35 proyectos**, avalados por **95 estudiantes** de Secundaria y Bachillerato de la Comunitat Valenciana.
+
+El próximo 15 de mayo escucharemos a los equipos finalistas, que expondrán sus trabajos en Valencia, y se designará a los ganadores que viajarán a Canarias para representar a la Comunitat Valenciana en la fase nacional, *AVATAR: Descubriendo la Estadística en el País de los Datos*, organizada por la Sociedad de Estadística, Investigación Operativa y Ciencia de Datos (SEIO).
+
+## Y un curso para el profesorado
+
+Hoy mismo, el equipo de Va de Dades! empieza con el CEFIRE de Gandía el curso de 30 horas [«Integrando IA Generativa y Estadística en Proyectos de Investigación Multidisciplinar para Docentes de Secundaria. Del dato a la evidencia con Va de Dades»](https://sites.google.com/umh.es/iaestadisticavadedades/inicio).
+
+Con él intentaremos dar al profesorado de Secundaria y Bachillerato una visión integral de cómo diseñar y desarrollar proyectos multidisciplinares con Estadística en sus aulas, con la ayuda de la IA. Porque la alfabetización digital y estadística es crucial en el siglo XXI.
+
+Gracias a todos nuestros patrocinadores en la UMH, la UV y el IVE.
+
+::: {.aviso-migrada}
+Publicado originalmente en LinkedIn el 23/4/2026, en dos partes: [el concurso](https://www.linkedin.com/feed/update/urn:li:activity:7453044092864856064/) y [el curso](https://www.linkedin.com/feed/update/urn:li:activity:7453046523304763392/).
+:::

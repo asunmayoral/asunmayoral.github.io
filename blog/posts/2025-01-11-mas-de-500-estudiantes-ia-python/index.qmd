@@ -1,0 +1,17 @@
+---
+title: "Más de 500 estudiantes de la UMH aprenden IA con Python"
+date: 2025-01-11
+categories: [Docencia, IA]
+image: santander-open-academy.webp
+description: "Balance de 2024 del curso Fundamentos de IA usando Python: cinco ediciones y 502 estudiantes matriculados."
+---
+
+Ha sido, y sigue siendo, un orgullo formar parte del equipo de docentes que estamos llevando a cabo esta iniciativa de formación en IA, enseñando a nuestros estudiantes de la UMH a programar con Python, sea cual sea su disciplina.
+
+La UMH acaba de publicar el [balance de 2024](https://comunicacion.umh.es/2025/01/08/la-umh-forma-a-mas-de-500-estudiantes-en-inteligencia-artificial-durante-2024/) del curso **Fundamentos de IA usando Python**: 25 horas, cinco ediciones entre marzo y noviembre, 648 solicitudes y **502 estudiantes matriculados**, de grado, máster y doctorado. Lo coordinó Federico Botella y lo financió el Banco Santander, así que para el alumnado fue gratuito.
+
+En 2025 seguimos, con dos nuevas ediciones previstas y 250 plazas más.
+
+::: {.aviso-migrada}
+Publicado originalmente [en LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7283907782569844736/) el 11/1/2025. Aquí se han añadido los datos de la noticia de la UMH.
+:::
