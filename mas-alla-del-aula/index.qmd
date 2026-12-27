@@ -2,6 +2,7 @@
 title: "Más allá del aula"
 aliases:
   - /divulgacion/
+  - /innovacion/
 description: "Divulgación, innovación docente y materiales en abierto: concursos, ferias, jornadas y proyectos hechos en equipo."
 listing:
   - id: inno-marcha
@@ -11,6 +12,10 @@ listing:
   - id: inno-bloques
     contents: ../proyectos/proyectos.yml
     template: ../_templates/innovacion-bloques.ejs
+    page-size: 500
+  - id: inno-etapa
+    contents: etapa-innovacion.yml
+    template: ../_templates/innovacion-etapa.ejs
     page-size: 500
   - id: inno-blog
     contents: "../blog/posts/*/index.qmd"
@@ -36,6 +41,9 @@ Aquí encontrarás "cosicas" que hemos ido haciendo, a veces construyendo e incl
 Pulsa en cada apartado para desplegarlo.
 
 ::: {#inno-bloques}
+:::
+
+::: {#inno-etapa}
 :::
 
 Los cursos de comunicación científica, herramientas web y metodologías activas que imparto son docencia y están en [Docencia](../docencia/index.qmd#tema-comunicacion). Los materiales para usar en clase, en [Recursos](../recursos/index.qmd).

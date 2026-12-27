@@ -7,12 +7,14 @@ __pycache__/
 
 **/*.quarto_ipynb
 /_to_delete/
+/Claude outputs/
 
 # Documentos personales: nunca al repositorio público
 *.pdf
 !files/**/*.pdf
-!divulgacion/jic/**/*.pdf
-!divulgacion/fecitelx/*.pdf
+!mas-alla-del-aula/jic/**/*.pdf
+!mas-alla-del-aula/fecitelx/*.pdf
+!mas-alla-del-aula/jornadas/*.pdf
 sobre-mi/CVN*
 CVN*.pdf
 **/CVN*.pdf

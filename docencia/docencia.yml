@@ -1,6 +1,6 @@
 # Docencia. Una entrada por asignatura, curso o trabajo dirigido. De aquí salen las tarjetas de
 # «Este curso», la lista de cursos y formación, la línea temporal y los acordeones de docencia/index.qmd.
-# (Los proyectos de innovación y los materiales formativos no son docencia: están en innovacion/index.qmd.)
+# (Los proyectos de innovación y los materiales formativos no son docencia: están en mas-alla-del-aula/index.qmd.)
 # Grado, licenciaturas y másteres de la UMH: confirmados por Asun a partir del CVN de docencia (nov. 2026).
 # Los TFG y TFM dirigidos NO van aquí: salen de docencia/trabajos.yml, que genera scripts/trabajos_desde_excel.py
 # a partir de fuentes/TFG_TFM_dirigidos.xlsx. Las tesis dirigidas están en investigacion/investigacion.yml.
@@ -431,9 +431,9 @@
   bloque: profesorado
   temas: [metodologia]
   desde: 2014
-  hasta: 2017
+  hasta: 2019
   corto: "Dirección del Experto en Innovación Tecnológica"
-  detalle: "Título propio de la UMH para la formación del profesorado"
+  detalle: "Título propio de la UMH para la formación del profesorado. Cinco ediciones"
   enlaces:
     - {texto: "web del título", url: "https://iteumh.umh.es/presentacion/"}
 

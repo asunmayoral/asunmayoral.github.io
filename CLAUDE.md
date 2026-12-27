@@ -12,8 +12,8 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 | `recursos/recursos.yml` | **Catálogo de recursos.** Una entrada por recurso |
 | `recursos/<tema>/index.qmd` | Páginas propias de recursos alojados aquí (p. ej. `bayesiana/`) |
 | `proyectos/proyectos.yml` | Proyectos y contratos (solo datos; no hay página Proyectos). La `categoria` decide en qué página sale cada uno |
-| `innovacion/index.qmd` | Más allá del aula (antes «Divulgación»; la carpeta y la dirección siguen siendo `innovacion`): lo que Asun organiza o prueba fuera del aula. «En marcha» (`innovacion-marcha.ejs`: lo que tiene `estado: Activo`) y tres acordeones (`innovacion-bloques.ejs`): «Concursos, ferias y jornadas» (`#eventos`), «Proyectos de innovación docente» (`#innovacion`) y «Materiales formativos en abierto» (`#materiales`). Todo sale de `proyectos.yml`. `/divulgacion/` redirige aquí |
-| `divulgacion/jic/`, `divulgacion/fecitelx/` | Páginas de eventos por ediciones (Jornadas JIC 2017-2018 y FeCiTElx 2015-2018) con sus documentos. Cada edición es un bloque `.edicion` (con chapa redonda `.edicion-chapa` o logotipo apaisado `.con-logo` / `.edicion-logo`), datos en `.edicion-dato` y documentos como enlaces `.perfil`. Sus PDF son la excepción a la regla `*.pdf` de `.gitignore` y se publican por `resources` de `_quarto.yml`; una página nueva de este tipo necesita añadir su carpeta en los dos sitios |
+| `mas-alla-del-aula/index.qmd` | Más allá del aula (antes «Divulgación» e «Innovación y divulgación»; `/divulgacion/` e `/innovacion/` redirigen aquí): lo que Asun organiza o prueba fuera del aula. «En marcha» (`innovacion-marcha.ejs`: lo que tiene `estado: Activo`) (campo opcional `logo`) y cuatro acordeones: tres de `innovacion-bloques.ejs`: «Concursos, ferias y jornadas» (`#eventos`), «Proyectos de innovación docente» (`#innovacion`) y «Alfabetización digital e IA» (`#materiales`, con los créditos de UNIDIGITAL-UMH), que salen de `proyectos.yml`; y «Innovación docente en la UMH, 2007–2019» (`#etapa-innovacion`, `innovacion-etapa.ejs`), que sale de `mas-alla-del-aula/etapa-innovacion.yml`: ahí solo se menciona y enlaza lo que ya tiene ficha propia. Cada bloque tiene su color (clases `.m-<id>` en `styles/mystat.scss`). `mas-alla-del-aula/documentos/` guarda memorias y programas que no se publican (PDF ignorados por git); los programas que sí se publican están en `mas-alla-del-aula/jornadas/` y se enlazan desde la ficha de las Jornadas de Innovación Docente |
+| `mas-alla-del-aula/jic/`, `mas-alla-del-aula/fecitelx/` | Páginas de eventos por ediciones (Jornadas JIC 2017-2018 y FeCiTElx 2015-2018) con sus documentos. Cada edición es un bloque `.edicion` (con chapa redonda `.edicion-chapa` o logotipo apaisado `.con-logo` / `.edicion-logo`), datos en `.edicion-dato` y documentos como enlaces `.perfil`. Sus PDF son la excepción a la regla `*.pdf` de `.gitignore` y se publican por `resources` de `_quarto.yml`; una página nueva de este tipo necesita añadir su carpeta en los dos sitios |
 | `blog/posts/AAAA-MM-DD-slug/index.qmd` | Entradas del Blog; imágenes en la misma carpeta |
 | `investigacion/index.qmd` | Perfil investigador: línea temporal, líneas de trabajo, publicaciones y entradas del blog relacionadas |
 | `investigacion/investigacion.yml` | Líneas, etapas profesionales, publicaciones y tesis (los proyectos salen de `proyectos/proyectos.yml`) |
@@ -58,8 +58,8 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 ### Añadir o actualizar un proyecto
 Entrada en `proyectos/proyectos.yml` (los campos están descritos al principio del fichero).
 - `categoria` decide la página. Criterio (dic. 2026): **si Asun da clase, es Docencia; si lo organiza o lo prueba, es Más allá del aula**. No se decide por el tema.
-  - `Innovación docente` y `Materiales formativos` → sus acordeones en `innovacion/index.qmd`. `Materiales formativos` son los proyectos de generación de materiales de Unidigital UMH (fondos UE del Plan de Recuperación, 2021-2022): Prodigital (IP), IASAC y Simustat. IA4legos es un programa de cursos y está en Docencia › Formación continua (2023-2025).
-  - `Divulgación` (concursos, ferias, jornadas, congresos de estudiantes) → «Concursos, ferias y jornadas» de `innovacion/index.qmd`. Las jornadas de una red de investigación (Outdoor Training, red GESTINFO) van en Investigación.
+  - `Innovación docente` y `Materiales formativos` → sus acordeones en `mas-alla-del-aula/index.qmd`. `Materiales formativos` son los proyectos de generación de materiales de Unidigital UMH (fondos UE del Plan de Recuperación, 2021-2022): Prodigital (Asun, responsable en la UMH), IASAC y Simustat (Asun, colaboradora); el campo `rol` lo muestra en negrita. UNIDIGITAL fue de enero de 2021 a diciembre de 2022; las presentaciones de los recursos, en 2023. IA4legos es un programa de cursos y está en Docencia › Formación continua (2023-2025).
+  - `Divulgación` (concursos, ferias, jornadas, congresos de estudiantes) → «Concursos, ferias y jornadas» de `mas-alla-del-aula/index.qmd`. Las jornadas de una red de investigación (Outdoor Training, red GESTINFO) van en Investigación.
   - `Investigación` y `Contratos` → `investigacion/index.qmd`, dentro de su `linea` (sin `linea` van a «Otras ayudas»).
   - Un proyecto docente que generó publicaciones lleva además `linea`, `desde` y `hasta` y aparece también en Investigación (ADAS, PIC, TFGi).
 - Regla general: cada cosa tiene **una sola casa** y desde las demás se enlaza, no se duplica. Los cursos sobre comunicación científica son docencia: viven en Docencia, tema «Comunicación y herramientas web», y Más allá del aula solo los enlaza.
@@ -67,6 +67,7 @@ Entrada en `proyectos/proyectos.yml` (los campos están descritos al principio d
 - `estado: Activo` lo muestra en la portada y, si no es de investigación, destacado en «En marcha» de Más allá del aula (sin repetirlo en su acordeón). Si termina, cambia a `Histórico`.
 - `orden`: año de inicio (ordena de más reciente a más antiguo dentro de cada categoría).
 - Fuente de datos para completar: el CVN de Asun (no se sube nunca al repositorio: contiene datos personales).
+- Los códigos e IP se toman solo del CVN de Asun, no del de otros miembros del equipo.
 - IP = quien figura como «Director» en el CVN (si es Asun, «IP: A. M. Mayoral»). No se usa otra figura de dirección.
 - No se publican cuantías ni importes de proyectos o contratos.
 
@@ -96,7 +97,7 @@ La página `docencia/index.qmd` no se edita para añadir contenido: se genera co
 - Un curso con varias ediciones lleva `ediciones` (lista de `anio`, `programa`, `universidad`) y sale con su lista desplegable.
 - `corto` es el nombre abreviado de la barra; `id` fija el ancla si otra página enlaza a la entrada (`comunicacion-cientifica` y `comunicacion-web`).
 - El orden de las listas es automático (en curso primero; luego de lo más reciente a lo más antiguo).
-- Los proyectos de innovación, los materiales formativos y la organización de eventos no van en Docencia: están en `innovacion/index.qmd`.
+- Los proyectos de innovación, los materiales formativos y la organización de eventos no van en Docencia: están en `mas-alla-del-aula/index.qmd`.
 - El script `_templates/acordeon.html` (incluido en todas las páginas desde `_quarto.yml`) abre el acordeón al que apunta un enlace `#ancla`.
 
 ## Estilo

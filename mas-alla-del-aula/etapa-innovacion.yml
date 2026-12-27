@@ -1,0 +1,98 @@
+# Bloque «Innovación docente en la UMH, 2007–2019» de Más allá del aula (etapa de vicerrectora adjunta).
+# Fuentes: memorias de innovación 2013, 2014-15 y 2015-16, convocatorias INNOVA+ 2015 y 2016 e InDiCo2017,
+# acta de la V edición del Experto ITE (nov. 2019) y entradas del blog. Sin importes.
+# Campos: grupo (formar | apoyar | acercar), orden, anios (opcional), title, texto, enlaces (opcional, {texto, url})
+# Lo que ya tiene ficha o página propia (FeCiTElx, JIC, las Jornadas, el Experto) aquí solo se menciona y se enlaza.
+
+- grupo: formar
+  orden: 1
+  title: "Formación en recursos web"
+  texto: "Diseño y coordinación de cursos para profesorado de la UMH: sitios web, blogs, calendarios y documentos compartidos, evaluación en línea."
+  enlaces:
+    - {texto: "Cursos que impartí", url: "/docencia/index.html#profesorado"}
+
+- grupo: formar
+  orden: 2
+  anios: "2011"
+  title: "GoUMH, las herramientas de Google en la UMH"
+  texto: "Puesta en marcha en la universidad, a partir del acuerdo firmado a finales de 2011, con guías y formación para profesorado, estudiantes y personal de administración."
+
+- grupo: formar
+  orden: 3
+  anios: "2014–2019"
+  title: "iteUMH, Experto Universitario en Innovación Tecnológica en Educación"
+  texto: "Diseño y dirección de un título propio de diez módulos y 200 horas para profesorado de la UMH, con cinco ediciones. En 2017 hubo una especial para alumnado y titulados del Máster de Profesorado."
+  enlaces:
+    - {texto: "Web del título", url: "https://iteumh.umh.es/"}
+    - {texto: "Una sesión, en el blog", url: "/blog/posts/2017-03-31-innovacion-educativa-en-el-siglo-xxi/index.html"}
+
+- grupo: apoyar
+  orden: 1
+  title: "Programas de innovación docente"
+  texto: "Organización de las convocatorias anuales para profesorado de la UMH: proyectos de innovación y mejora docente, INNOVA+ y, desde el curso 2016-17, PIEU."
+  enlaces:
+    - {texto: "Monográfico de Innovación UMH 2017", url: "/blog/posts/2018-12-12-monografico-de-innovacion-umh-2017/index.html"}
+
+- grupo: apoyar
+  orden: 2
+  anios: "2009–2014"
+  title: "Jornadas de Innovación Docente"
+  texto: "Cinco ediciones para que el profesorado contara lo que estaba probando en sus clases."
+  enlaces:
+    - {texto: "Programas", url: "#pro-jornadas-de-innovacion-docente-umh"}
+
+- grupo: apoyar
+  orden: 3
+  anios: "Desde 2013"
+  title: "PLE, Plan de Lanzamiento y Estímulo del Aprendizaje"
+  texto: "Apoyo al profesorado para grabar vídeos con los que acompañar sus clases y para abrir blogs de asignatura. En 2015, la Universidad Europea de Valencia reconoció este trabajo con un premio."
+  enlaces:
+    - {texto: "El premio, en el blog", url: "/blog/posts/2015-07-13-jornadas-de-innovacion-docente-universitaria-en-la-universidad-europea/index.html"}
+
+- grupo: apoyar
+  orden: 4
+  title: "EDITA"
+  texto: "Ayuda para publicar libros docentes digitales en la Editorial UMH."
+  enlaces:
+    - {texto: "Editorial UMH", url: "https://editorial.umh.es/"}
+
+- grupo: acercar
+  orden: 1
+  anios: "Desde 2013"
+  title: "DIVULGA"
+  texto: "Para animar a profesorado y estudiantado a divulgar la ciencia, con la grabación y publicación en abierto de seminarios."
+
+- grupo: acercar
+  orden: 2
+  title: "EduUMH"
+  texto: "Vídeos y blogs para dar a conocer los grados y másteres de la universidad."
+
+- grupo: acercar
+  orden: 3
+  anios: "2015–2018"
+  title: "FeCiTElx"
+  texto: "La Feria de Ciencia y Tecnología en Elche: cuatro ediciones con talleres, charlas y proyectos de colegios e institutos."
+  enlaces:
+    - {texto: "Las cuatro ediciones", url: "/mas-alla-del-aula/fecitelx/index.html"}
+
+- grupo: acercar
+  orden: 4
+  anios: "2016–2019"
+  title: "ÓSMOSIS"
+  texto: "Proyectos de innovación compartidos entre docentes de Secundaria y otros niveles y profesorado de la UMH: más de 50 en tres cursos."
+  enlaces:
+    - {texto: "El programa, en el blog", url: "/blog/posts/2019-07-23-programa-osmosis-umh-para-la-innovacion-educativa/index.html"}
+
+- grupo: acercar
+  orden: 5
+  anios: "2017–2018"
+  title: "JIC, Jornadas de Innovación Colaborativa"
+  texto: "Dos ediciones para que docentes de Primaria a la Universidad compartieran experiencias."
+  enlaces:
+    - {texto: "Las dos ediciones", url: "/mas-alla-del-aula/jic/index.html"}
+
+- grupo: acercar
+  orden: 6
+  anios: "Desde 2017"
+  title: "ORGANIZA, CUENTA e IMPLICA"
+  texto: "Tres programas para facilitar la organización de jornadas de puertas abiertas y ferias, contar ciencia en ellas y colaborar en actividades de proyección social con centros preuniversitarios."

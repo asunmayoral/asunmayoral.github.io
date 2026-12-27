@@ -1,0 +1,21 @@
+<%
+// Acordeón «Innovación docente en la UMH, 2007–2019» de Más allá del aula. Datos: mas-alla-del-aula/etapa-innovacion.yml
+const grupos = [
+  { id: 'formar', title: 'Formar al profesorado' },
+  { id: 'apoyar', title: 'Apoyar a quien quería probar cosas' },
+  { id: 'acercar', title: 'Abrir la universidad a su entorno' }
+].map(g => ({ ...g, xs: items.filter(i => i.grupo === g.id).sort((a, b) => Number(a.orden) - Number(b.orden)) }));
+%>
+<details class="acordeon proyectos m-etapa" id="etapa-innovacion">
+<summary>Innovación docente en la UMH, 2007–2019</summary>
+<p>Durante esos años fui vicerrectora adjunta de la UMH, vinculada a distintos vicerrectorados y siempre con la innovación como tarea. Varias de las iniciativas de esta página vienen de ahí. Salieron adelante en equipo: con los vicerrectores de cada etapa, el Servicio de Innovación y Apoyo Técnico a la Docencia y a la Investigación (SIATDI) y, sobre todo, el profesorado que se animó a participar.</p>
+<% for (const g of grupos) { %>
+<h3><%= g.title %></h3>
+<% for (const i of g.xs) { %>
+<div class="asig">
+<p><% if (i.anios) { %><span class="anio"><%= i.anios %></span> <% } %><strong><%= i.title %></strong>. <%= i.texto %><% for (const e of (i.enlaces || [])) { %> · <a href="<%- e.url %>"><%= e.texto %></a><% } %></p>
+</div>
+<% } %>
+<% } %>
+<p>Lo resumí en 2017 en el simposio IMAT: <a href="https://youtu.be/urqCFcifoQ0">Innovación educativa en la UMH (vídeo)</a>.</p>
+</details>

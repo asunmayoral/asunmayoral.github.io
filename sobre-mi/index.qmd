@@ -28,7 +28,7 @@ Respecto a mi parte más personal, sigo casada más de 25 años con otro estadí
 - [2023–2025]{.anio} Cursos de formación continua en la UMH dentro del programa [IA4legos](https://ia4legos.umh.es/), de formación en inteligencia artificial y ciencia de datos con Python.
 - [2021–2022]{.anio} IP en la UMH del proyecto [Prodigital](https://unidigital.umh.es/prodigital/) y participación en [IASAC](https://unidigital.umh.es/iasac/) y [Simustat](https://unidigitalsimustat.umh.es/proyecto/), dentro de [Unidigital UMH](https://unidigital.umh.es/): materiales formativos para la competencia digital, la inteligencia artificial y la estadística con Python (fondos UE del Plan de Recuperación).
 - [2020–]{.anio} De nuevo solo profesora que disfruta aprendiendo.
-- [2014–2017]{.anio} Directora del Título de Experto Universitario UMH en Innovación Tecnológica en Educación.
+- [2014–2019]{.anio} Directora del Título de Experto Universitario UMH en Innovación Tecnológica en Educación.
 - [2011–2020]{.anio} Coordinadora de la asignatura TICs para la docencia y el aprendizaje en Secundaria, Máster de Profesorado.
 - [2010–2011]{.anio} Directora del Máster Universitario en Formación del Profesorado de ESO, Bachillerato, FP y EI en la UMH.
 - [2008–]{.anio} Profesora Titular de Universidad.
@@ -38,7 +38,7 @@ Respecto a mi parte más personal, sigo casada más de 25 años con otro estadí
 - [1994–1997]{.anio} Becaria FPI de la Generalitat Valenciana, en la Universitat de València.
 :::
 
-La organización de ferias, concursos y jornadas está en [Más allá del aula](../innovacion/index.qmd).
+La organización de ferias, concursos y jornadas está en [Más allá del aula](../mas-alla-del-aula/index.qmd).
 
 :::
 

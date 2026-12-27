@@ -45,7 +45,7 @@ Lo que imparto, y he impartido, a profesorado, profesionales y estudiantes de po
 
 ## Cursos en abierto, para seguir por tu cuenta
 
-Los preparamos en equipo en [Unidigital UMH](../innovacion/index.qmd#materiales), con fondos europeos de recuperación. No son cursos que yo haya impartido, sino materiales libres para aprender a tu ritmo o usar en clase.
+Los preparamos en equipo en [Unidigital UMH](../mas-alla-del-aula/index.qmd#materiales), con fondos europeos de recuperación: fui la responsable en la UMH de Prodigital y colaboré en Simustat e IASAC. No son cursos que yo haya impartido, sino materiales libres para aprender a tu ritmo o usar en clase.
 
 ```{=html}
 <div class="tarjetas cursos-abiertos">
@@ -85,7 +85,7 @@ Cada barra es una asignatura o un curso, colocada en los años en que la he impa
 ::: {#doc-bloques}
 :::
 
-Los proyectos de innovación docente y los materiales formativos en abierto están en [Más allá del aula](../innovacion/index.qmd#innovacion).
+Los proyectos de innovación docente y los materiales formativos en abierto están en [Más allá del aula](../mas-alla-del-aula/index.qmd#innovacion).
 
 ::: {.blog-caja}
 ## En el blog

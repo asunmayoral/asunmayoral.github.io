@@ -7,19 +7,21 @@ const bloques = [
   { id: 'eventos', title: 'Concursos, ferias y jornadas', abierto: true, xs: pro('Divulgación') },
   { id: 'innovacion', title: 'Proyectos de innovación docente', xs: pro('Innovación docente'),
     nota: 'Algunos de estos proyectos dieron lugar a publicaciones: están en la línea «Educación, innovación y espacios educativos» de <a href="../investigacion/index.html#linea-educacion">Investigación</a>.' },
-  { id: 'materiales', title: 'Materiales formativos en abierto', xs: pro('Materiales formativos'),
-    intro: 'Prodigital, IASAC y Simustat forman parte de <a href="https://unidigital.umh.es/">Unidigital UMH</a>, la parte de la UMH del Plan UniDigital: el programa nacional, con fondos europeos de recuperación, para modernizar y digitalizar la universidad pública.' }
+  { id: 'materiales', title: 'Alfabetización digital e IA', xs: pro('Materiales formativos'),
+    intro: 'Materiales formativos en abierto, creados en equipo dentro de <a href="https://unidigital.umh.es/">UNIDIGITAL-UMH</a>, el desarrollo en la UMH, entre enero de 2021 y diciembre de 2022, del Plan UniDigital para la modernización y digitalización del sistema universitario español. Los recursos se presentaron en 2023. Fui la responsable en la UMH de Prodigital y colaboré en IASAC y Simustat. Coordinador general en la UMH: Federico Botella Beviá.',
+    creditos: 'Financiado por la Unión Europea, NextGenerationEU, a través del Ministerio de Universidades y del Plan de Recuperación, Transformación y Resiliencia (<a href="https://www.boe.es/eli/es/rd/2021/07/27/641">Real Decreto 641/2021, de 27 de julio</a>).' }
 ];
 %>
 <% for (const b of bloques) { if (!b.xs.length) continue; %>
-<details class="acordeon proyectos" id="<%= b.id %>"<%= b.abierto ? ' open' : '' %>>
+<details class="acordeon proyectos m-<%= b.id %>" id="<%= b.id %>"<%= b.abierto ? ' open' : '' %>>
 <summary><%= b.title %></summary>
 <% if (b.intro) { %><p><%= b.intro %></p><% } %>
+<% if (b.creditos) { %><p class="creditos"><%= b.creditos %></p><% } %>
 <% for (const item of b.xs) { %>
 <div class="asig" id="pro-<%= slug(item.title) %>">
 <p><span class="anio"><%= item.anios %></span> <strong><% if (item.path) { %><a href="<%- item.path %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></strong>. <%= item.description %></p>
 <% if (item.detalle && item.detalle.length) { %><ul class="detalle"><% for (const d of item.detalle) { %><li><%= d %></li><% } %></ul><% } %>
-<% if (item.papel || item.financiacion || item.mas) { %><p class="pie"><%= [item.papel, item.financiacion, item.mas ? `<a href="${item.mas}">${item.mas_texto || 'Más información'}</a>` : '', item.mas2 ? `<a href="${item.mas2}">${item.mas2_texto || 'Más información'}</a>` : '', item.mas3 ? `<a href="${item.mas3}">${item.mas3_texto || 'Más información'}</a>` : ''].filter(Boolean).join(' · ') %></p><% } %>
+<% if (item.rol || item.papel || item.financiacion || item.mas) { %><p class="pie"><%= [item.rol ? `<strong>${item.rol}</strong>` : '', item.papel, item.financiacion, item.mas ? `<a href="${item.mas}">${item.mas_texto || 'Más información'}</a>` : '', item.mas2 ? `<a href="${item.mas2}">${item.mas2_texto || 'Más información'}</a>` : '', item.mas3 ? `<a href="${item.mas3}">${item.mas3_texto || 'Más información'}</a>` : ''].filter(Boolean).join(' · ') %></p><% } %>
 </div>
 <% } %>
 <% if (b.nota) { %><p><%= b.nota %></p><% } %>

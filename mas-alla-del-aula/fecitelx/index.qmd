@@ -2,6 +2,8 @@
 title: "FeCiTElx, Feria de Ciencia y Tecnología en Elche"
 description: "Cuatro ediciones, de 2015 a 2018, de la feria con la que la UMH sacó la ciencia y la tecnología a la calle. Aquí están los folletos, programas y demás documentos de cada una."
 image: fecitelx2018_banner.png
+aliases:
+  - /divulgacion/fecitelx/
 ---
 
 FeCiTElx es la Feria de Ciencia y Tecnología en Elche que arrancamos en 2015 en la Universidad Miguel Hernández desde el Vicerrectorado de Investigación e Innovación. Queríamos conectar la ciudad de Elche con la Universidad Miguel Hernández a través de su estudiantado, profesorado y profesionales vinculados: compartir experiencias y proyectos de ciencia y tecnología, y motivar a escolares y universitarios hacia la formación y la divulgación científica. Coordinamos las cuatro primeras ediciones, de 2015 a 2018, y desde 2017 con la colaboración más cercana de la Facultad de Ciencias Experimentales.
@@ -105,4 +107,4 @@ En el blog: [en Programa CIO](../../blog/posts/2015-05-12-fecitelx2015-en-progra
 :::
 :::
 
-[Volver a Más allá del aula](../../innovacion/index.qmd){.btn-pill .line}
+[Volver a Más allá del aula](../index.qmd){.btn-pill .line}

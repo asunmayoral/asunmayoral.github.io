@@ -2,6 +2,8 @@
 title: "Jornadas de Innovación Colaborativa UMH (JIC)"
 description: "Dos ediciones, 2017 y 2018, para que docentes de todos los niveles educativos compartieran sus experiencias de innovación. Aquí están los programas, los libros de actas y el resto de documentos."
 image: jic2018/jic2018_banner.png
+aliases:
+  - /divulgacion/jic/
 ---
 
 Las Jornadas de Innovación Colaborativa (JIC) reunieron en el Campus de Elche de la UMH a profesorado de Primaria, Secundaria, Formación Profesional y Universidad para contar lo que estaba probando en sus aulas y buscar con quién emprender proyectos nuevos. Las organizó el Vicerrectorado de Investigación e Innovación de la UMH, y yo me ocupé de su organización como vicerrectora adjunta de Innovación Tecnológica.
@@ -59,4 +61,4 @@ Las jornadas se cerraron con la entrega de los Premios ÓSMOSIS a la excelencia 
 :::
 :::
 
-[Volver a Más allá del aula](../../innovacion/index.qmd){.btn-pill .line}
+[Volver a Más allá del aula](../index.qmd){.btn-pill .line}

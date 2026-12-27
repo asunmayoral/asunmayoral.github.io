@@ -1,7 +1,7 @@
 <%
 // Acordeones de «Trayectoria docente»: grado y licenciaturas, y trabajos dirigidos.
 // Datos: docencia/docencia.yml y docencia/trabajos.yml. Los cursos de postgrado, formación continua y profesorado
-// salen en docencia-cursos.ejs; la innovación docente, en innovacion/index.qmd.
+// salen en docencia-cursos.ejs; la innovación docente, en mas-alla-del-aula/index.qmd.
 const HOY = new Date().getFullYear();
 const slug = (t) => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 const actual = (i) => !i.hasta || Number(i.hasta) > HOY;

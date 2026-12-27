@@ -6,9 +6,10 @@ project:
   resources:
     - "files/**"
     - "images/**"
-    - "divulgacion/jic/**/*.pdf"
-    - "divulgacion/fecitelx/*.pdf"
-    - "divulgacion/fecitelx/*.png"
+    - "mas-alla-del-aula/jic/**/*.pdf"
+    - "mas-alla-del-aula/fecitelx/*.pdf"
+    - "mas-alla-del-aula/jornadas/*.pdf"
+    - "mas-alla-del-aula/fecitelx/*.png"
 
 lang: es
 
@@ -30,7 +31,7 @@ website:
       - text: Docencia
         href: docencia/index.qmd
       - text: Más allá del aula
-        href: innovacion/index.qmd
+        href: mas-alla-del-aula/index.qmd
       - text: Investigación
         href: investigacion/index.qmd
       - text: Recursos

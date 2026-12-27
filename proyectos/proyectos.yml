@@ -14,9 +14,11 @@
 #   desde, hasta (opcional) años de inicio y fin. En los demás son informativos.
 #   description  qué es, en una o dos frases
 #   papel        (opcional) equipo o IP (IP = quien figura como director en el CVN)
+#   rol          (opcional) papel de Asun, en negrita al empezar la ficha (Alfabetización digital e IA)
 #   financiacion (opcional) entidad y código de la convocatoria (sin importes)
 #   detalle      (opcional) lista de líneas para series de contratos o ediciones
 #   path         (opcional) enlace principal
+#   logo         (opcional) imagen en images/; sale en el recuadro «En marcha» de Más allá del aula
 #   mas          (opcional) segundo enlace, p. ej. la entrada del blog
 #   mas_texto    (opcional) texto de ese segundo enlace
 #   mas2, mas2_texto (opcional) un tercer enlace y su texto
@@ -31,7 +33,8 @@
   desde: 2021
   hasta: 2022
   description: "«Evaluación, desarrollo y certificación de la competencia digital de la comunidad universitaria», proyecto interuniversitario coordinado por la Universitat Jaume I. En la UMH generamos recursos de aprendizaje en abierto para la competencia digital de la ciudadanía (DigComp) y la competencia digital docente (DigCompEdu), en el área 2 de ambos marcos: comunicación y colaboración, y contenidos digitales. Con las contribuciones de las universidades participantes se construyó la plataforma común Prodigital."
-  papel: "IP en la UMH: A. M. Mayoral, con F. Botella, F. Montiel y J. Américo"
+  rol: "Responsable en la UMH (IP)"
+  papel: "Con F. Botella, F. Montiel y J. Amérigo"
   financiacion: "Unidigital UMH, fondos UE del Plan de Recuperación, Transformación y Resiliencia"
   path: https://unidigital.umh.es/prodigital/
   mas: https://uni-prodigital.es/
@@ -47,7 +50,7 @@
   desde: 2021
   hasta: 2022
   description: "Proyecto interuniversitario coordinado por la Universidad de Zaragoza para enseñar inteligencia artificial en todas las disciplinas, no solo en informática. En la UMH se elaboraron materiales formativos de Machine Learning y Deep Learning."
-  papel: "Colaboración"
+  rol: "Colaboradora"
   financiacion: "Unidigital UMH, fondos UE del Plan de Recuperación, Transformación y Resiliencia"
   path: https://unidigital.umh.es/iasac/
   mas: https://unidigitaliasac.unizar.es/
@@ -70,6 +73,7 @@
     - "Módulo 2. Procesado inicial de datos: preparación y depuración, análisis exploratorio y visualización con matplotlib y Seaborn."
     - "Módulo 3. Probabilidad: cálculo de probabilidades, pruebas diagnósticas, distribuciones, simulación de Monte Carlo y distribuciones muestrales."
     - "Módulo 4. Generalización de conclusiones: estimación, intervalos de confianza, contrastes, datos categóricos, comparación de medias y regresión lineal y logística."
+  rol: "Colaboradora"
   papel: "Con F. Borrás, F. Botella, J. Moltó, J. Morales e I. Hernández"
   financiacion: "Unidigital UMH, fondos UE del Plan de Recuperación, Transformación y Resiliencia"
   path: https://unidigitalsimustat.umh.es/proyecto/
@@ -85,6 +89,7 @@
   description: "En marcha desde el curso 2022-23, el Concurso Valenciano de Estadística para la Ciencia de Datos, Va De Dades, promueve la alfabetización en datos y el desarrollo de proyectos multidisciplinares usando la Estadística como nexo de unión para la investigación con datos sobre problemas del entorno. Es un concurso dirigido a alumnado de Secundaria, Bachillerato y Ciclos formativos en la Comunitat Valenciana. Organiza UMH y UV con el patrocinio del IVE (Instituto Valenciano de Estadística)."
   papel: "Coordinación desde la UMH"
   path: https://vadedades.umh.es/
+  logo: /images/va-de-dades-logo.webp
   mas: https://sites.google.com/umh.es/iaestadisticavadedades/inicio
   mas_texto: "Curso IA generativa y estadística (CEFIRE Gandía, 2026)"
 
@@ -151,8 +156,13 @@
   hasta: 2019
   description: "Proyectos de innovación con profesorado de Secundaria dentro del Programa ÓSMOSIS de la UMH."
   detalle:
-    - "2019 · SALVEM ILLICE · OSMOSIS2018/32 · IP: A. M. Mayoral"
-    - "2017-2018 · Gamificación · OSMOSIS2017/33 · IP: A. M. Mayoral"
+    - "2019 · Valoración de la inclusión en los centros educativos para dar una respuesta inclusiva íntegra y global a toda la comunidad educativa · OSMOSIS2018/13 · IP: A. M. Mayoral"
+    - "2019 · Evaluación de competencias clave · OSMOSIS2018/33 · IP: A. M. Mayoral"
+    - "2019 · Gaming y role playing en el Programa de Aula Compartida (PAC). Otra manera de aprender primeros auxilios · OSMOSIS2018/47 · IP: J. M. Ramos Rincón"
+    - "2019 · SALVEM ILLICE · OSMOSIS2018/32 · IP: J. Morales"
+    - "2017-2018 · Proyecto TEA, educación basada en proyectos (IES Severo Ochoa) · OSMOSIS2017/10 · IP: A. M. Mayoral"
+    - "2017-2018 · Respuesta inclusiva a los alumnos con alta sensibilidad (IES Enric Valor) · OSMOSIS2017/40 · IP: A. M. Mayoral"
+    - "2017-2018 · Gamificación · OSMOSIS2017/33 · IP: J. Morales"
   path: /blog/posts/2019-07-23-programa-osmosis-umh-para-la-innovacion-educativa/index.html
 
 - title: "Aprendo haciendo: un proyecto de aprendizaje"
@@ -174,7 +184,7 @@
   desde: 2016
   hasta: 2017
   description: "Proyecto de divulgación del programa INNOVA+ de la UMH."
-  papel: "IP: A. M. Mayoral"
+  papel: "IP: J. Morales"
   financiacion: "UMH, INNOVA+2016-DIVULGA/091"
 
 - title: "Jornadas de Innovación Colaborativa UMH (JIC)"
@@ -186,8 +196,8 @@
   papel: "Organización"
   detalle:
     - "2018 · II Jornadas, JIC2018"
-    - "2017 · I Jornadas, JIC2017 · UMH, INDICO2017-DIVULGA/089 · IP: A. M. Mayoral"
-  path: /divulgacion/jic/index.html
+    - "2017 · I Jornadas, JIC2017 · UMH, INDICO2017-DIVULGA/086 · IP: A. M. Mayoral"
+  path: /mas-alla-del-aula/jic/index.html
   mas: /blog/posts/2017-06-21-i-jornadas-de-innovacion-colaborativa-jic-umh/index.html
   mas_texto: "Entrada del blog"
 
@@ -200,7 +210,7 @@
   papel: "Creación y organización"
   detalle:
     - "2014-2015 · Proyecto «Todos hacemos Ciencia y Tecnología. Feria en Elche», para FeCiTElx 2015 · FECYT, Programa de Cultura Científica y de la Innovación 2014, FCT-14-9230 · IP: F. Borrás"
-  path: /divulgacion/fecitelx/index.html
+  path: /mas-alla-del-aula/fecitelx/index.html
   mas: /blog/posts/2018-05-23-fecitelx-feria-de-ciencia-y-tecnologia-en-elche/index.html
   mas_texto: "Entrada del blog"
 
@@ -209,7 +219,11 @@
   estado: Histórico
   anios: "2009-2014, 5 ediciones"
   orden: 2009
-  description: "Organización de cinco ediciones de las jornadas de innovación docente de la universidad."
+  description: "Organización de cinco ediciones de las jornadas de innovación docente de la universidad. De tres de ellas se conserva el programa:"
+  detalle:
+    - '2014 · Jornadas INNOVA+2014, 30 de enero · <a href="/mas-alla-del-aula/jornadas/jornadas-innova-2014-programa.pdf">Programa (PDF)</a>'
+    - '2012 · III Jornadas de Innovación Docente, 1 de febrero · <a href="/mas-alla-del-aula/jornadas/iii-jornadas-2012-programa.pdf">Programa (PDF)</a>'
+    - '2010 · II Jornadas de Innovación Docente, 13 de diciembre · <a href="/mas-alla-del-aula/jornadas/ii-jornadas-2010-programa.pdf">Programa (PDF)</a>'
 
 - title: "Outdoor Training on Business Intelligence"
   categoria: Investigación

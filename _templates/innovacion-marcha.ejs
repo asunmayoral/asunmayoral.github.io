@@ -4,7 +4,8 @@ const slug = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').t
 const sel = items.filter(i => i.estado === 'Activo' && ['Divulgación', 'Innovación docente', 'Materiales formativos'].includes(i.categoria)).sort((a, b) => Number(b.orden) - Number(a.orden));
 %>
 <% for (const i of sel) { %>
-<article class="tarjeta proyecto en-marcha" id="pro-<%= slug(i.title) %>">
+<article class="tarjeta proyecto en-marcha<%= i.logo ? ' con-logo' : '' %>" id="pro-<%= slug(i.title) %>">
+<% if (i.logo) { %><img class="logo-proyecto" src="<%- i.logo %>" alt="Logotipo de <%= i.title %>"><% } %>
 <span class="estado"><%= i.anios %><% if (i.papel) { %> · <%= i.papel %><% } %></span>
 <h3><% if (i.path) { %><a href="<%- i.path %>"><%= i.title %></a><% } else { %><%= i.title %><% } %></h3>
 <p class="desc"><%= i.description %></p>
