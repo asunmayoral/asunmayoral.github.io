@@ -1,16 +1,15 @@
 <%
 // Docencia: acordeones «Grado y licenciaturas» (agrupado por titulación a partir de `detalle`) y «Trabajos fin de grado».
-// Datos: docencia/docencia.yml y docencia/trabajos.yml. De los TFM solo se da el total.
+// Datos: docencia/docencia.yml y docencia/trabajos.yml. Los TFM solo se mencionan. Sin recuentos.
 const HOY = new Date().getFullYear();
 const tit = (i) => String(i.detalle || '').split('. ')[0].split(',')[0];
 const reg = items.filter(i => i.bloque === 'grado' || i.bloque === 'licenciatura');
 const act = (i) => !i.hasta || Number(i.hasta) > HOY;
 const tits = [...new Set(reg.map(tit))].map(t => { const xs = reg.filter(i => tit(i) === t).sort((a, b) => b.desde - a.desde); const seg = []; for (const i of [...xs].reverse()) { const h = i.hasta ? Number(i.hasta) : 9999, u = seg[seg.length - 1]; if (u && Number(i.desde) <= u[1] + 1) u[1] = Math.max(u[1], h); else seg.push([Number(i.desde), h]); } const per = seg.map(u => u[1] === 9999 ? 'Desde ' + u[0] : u[0] + '–' + u[1]).join(' y '); return { t, per, ini: Math.min(...xs.map(i => Number(i.desde))), fin: xs.some(act) ? 9999 : Math.max(...xs.map(i => Number(i.hasta))), xs: [...new Set(xs.map(i => i.title))] }; }).sort((a, b) => b.fin - a.fin || b.ini - a.ini);
 const tfg = items.filter(i => i.clase === 'tfg').sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
-const tfm = items.filter(i => i.clase === 'tfm');
 %>
 <details class="acordeon d-grado" id="grado">
-<summary><span class="inv-sum"><span>Grado y licenciaturas</span><span class="inv-resumen"><%= tits.length %> titulaciones · 1997–hoy</span></span></summary>
+<summary><span class="inv-sum"><span>Grado y licenciaturas</span><span class="inv-resumen">Por titulaciones · desde 1997</span></span></summary>
 <% for (const x of tits) { %><div class="asig"><p><span class="anio"><%= x.per %></span> <strong><%= x.t %></strong>. <%= x.xs.join(', ') %>.</p></div>
 <% } %>
 </details>
@@ -18,5 +17,5 @@ const tfm = items.filter(i => i.clase === 'tfm');
 <summary><span class="inv-sum"><span>Trabajos fin de grado</span><span class="inv-resumen">Temas que he dirigido, por si buscas ideas</span></span></summary>
 <% for (const i of tfg) { %><div class="asig"><p><span class="anio"><%= i.curso %></span> <strong><%= i.title %></strong>. <%= i.estudiante %><% if (i.codirigido) { %> (codirección)<% } %>.</p></div>
 <% } %>
-<p class="grupo-intro">Entre 2012 y 2020 dirigí también <%= tfm.length %> trabajos fin de máster en el Máster de Formación del Profesorado. Las tesis doctorales están en <a href="../investigacion/index.html">Investigación</a>.</p>
+<p class="grupo-intro">Entre 2012 y 2020 dirigí también trabajos fin de máster en el Máster de Formación del Profesorado. Las tesis doctorales están en <a href="../investigacion/index.html">Investigación</a>.</p>
 </details>

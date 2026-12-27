@@ -35,12 +35,14 @@ listing:
 
 ## De un vistazo
 
-Doy clase en la universidad desde 1997. Las barras de tono fuerte siguen en marcha; al pulsar en una se abre su apartado.
+Doy clase en la universidad desde 1997. Cada barra es una titulación o un curso, a menudo con varias ediciones; las de tono fuerte siguen en marcha. Al pulsar en una se abre su apartado.
 
 ::: {#doc-tiempo}
 :::
 
 ## Con más detalle
+
+Esto es solo una selección: destaco lo más relevante y lo más actual. Detrás hay bastantes más cursos y ediciones.
 
 ::: {#doc-cursos}
 :::
@@ -48,7 +50,7 @@ Doy clase en la universidad desde 1997. Las barras de tono fuerte siguen en marc
 ::: {#doc-bloques}
 :::
 
-Si prefieres aprender por tu cuenta, hay cursos en abierto de [competencia digital](../blog/posts/2026-11-07-cursos-unidigital-prodigital/index.qmd), [estadística con Python](https://unidigitalsimustat.umh.es/contenidos/) e [inteligencia artificial](https://unidigitaliasac.unizar.es/ficha/librerias-machine-learning-nivel-intermedio). Los proyectos de innovación docente están en [Más allá del aula](../mas-alla-del-aula/index.qmd#innovacion) y los materiales, en [Recursos](../recursos/index.qmd).
+Si prefieres aprender por tu cuenta, hay cursos en abierto de [competencia digital](../blog/posts/2023-10-01-cursos-unidigital-prodigital/index.qmd), [estadística con Python](https://unidigitalsimustat.umh.es/contenidos/) e [inteligencia artificial](https://unidigitaliasac.unizar.es/ficha/librerias-machine-learning-nivel-intermedio). Los proyectos de innovación docente están en [Más allá del aula](../mas-alla-del-aula/index.qmd#innovacion) y los materiales, en [Recursos](../recursos/index.qmd).
 
 ::: {.blog-caja}
 ## En el blog

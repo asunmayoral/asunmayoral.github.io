@@ -16,7 +16,7 @@ import openpyxl
 import yaml
 
 FUENTE = sys.argv[1] if len(sys.argv) > 1 else "fuentes/CURSOS_Y_RECURSOS.xlsx"
-ENTRADA = "blog/posts/2026-11-07-cursos-unidigital-prodigital"
+ENTRADA = "blog/posts/2023-10-01-cursos-unidigital-prodigital"
 SALIDA = f"{ENTRADA}/cursos.yml"
 CATALOGO = "recursos/recursos-prodigital.yml"
 

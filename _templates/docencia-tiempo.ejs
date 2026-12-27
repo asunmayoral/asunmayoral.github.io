@@ -1,6 +1,6 @@
 <%
 // «De un vistazo»: línea temporal de Docencia. Datos: docencia/docencia.yml.
-// Grado y licenciaturas: una barra por titulación (se calcula sola). El resto: una barra por curso, salvo los que llevan `breve: true`.
+// Grado y licenciaturas: una barra por titulación (se calcula sola). El resto: una barra por curso, también los que llevan `breve: true` (esos abren el acordeón de su grupo).
 const HOY = new Date().getFullYear(), Y0 = 1997, Y1 = HOY + 1, SPAN = Y1 - Y0;
 const pc = (y) => ((y - Y0) / SPAN * 100).toFixed(2);
 const slug = (t) => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
@@ -19,8 +19,8 @@ for (const t of [...new Set(reglada.map(tit))]) {
 }
 const filas = [
   { id: 'grado', title: 'Grado y licenciaturas', sel: (i) => i.tramo },
-  { id: 'postgrado', title: 'Máster y doctorado', sel: (i) => i.bloque === 'postgrado' && !i.breve },
-  { id: 'profesorado', title: 'Formación del profesorado y continua', sel: (i) => (i.bloque === 'profesorado' || i.bloque === 'continua') && !i.breve }
+  { id: 'postgrado', title: 'Máster y doctorado', sel: (i) => i.bloque === 'postgrado' },
+  { id: 'profesorado', title: 'Formación del profesorado y continua', sel: (i) => i.bloque === 'profesorado' || i.bloque === 'continua' }
 ];
 const marcas = []; for (let y = 2000; y < Y1; y += 5) marcas.push(y);
 const rejilla = marcas.map(y => `<span class="tl-g" style="left:${pc(y)}%"></span>`).join('');
@@ -31,7 +31,7 @@ const norma = (i) => {
   h = Math.min(h, Y1);
   const hh = Number(i.hasta || d);
   const anios = i.anios || (i.hasta ? (hh === d ? String(d) : d + '–' + hh) : d + '–hoy');
-  return { i, d, h, actual, anios, href: '#' + (i.ancla || i.id || 'doc-' + d + '-' + slug(i.title)) };
+  return { i, d, h, actual, anios, href: '#' + (i.ancla || (i.breve && i.bloque) || i.id || 'doc-' + d + '-' + slug(i.title)) };
 };
 %>
 <div class="tl-wrap" tabindex="0" role="group" aria-label="Línea temporal de la docencia, de <%= Y0 %> a hoy. El mismo contenido está en las listas de esta página.">

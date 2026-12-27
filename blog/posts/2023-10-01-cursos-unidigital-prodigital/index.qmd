@@ -1,6 +1,8 @@
 ---
 title: "Cursos Unidigital-Prodigital: competencia digital en abierto"
-date: 2026-11-07
+date: 2023-10-01
+aliases:
+  - /blog/posts/2026-11-07-cursos-unidigital-prodigital/index.html
 categories: [Recursos, Innovación]
 description: "Siete cursos abiertos y 37 módulos, con sus PDF, vídeos y cuestionarios, para desarrollar la competencia digital de la ciudadanía (DigComp) y la competencia digital docente (DigCompEdu)."
 format:

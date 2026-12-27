@@ -8,7 +8,7 @@
 # Campos:
 #   title      nombre de la asignatura o curso (o título del trabajo dirigido)
 #   bloque     grado | licenciatura | postgrado | continua | profesorado
-#   breve      (opcional) true = no sale en la lista ni en la línea temporal; lo resume la frase `nota` de su grupo
+#   breve      (opcional) true = no sale en la lista (sí en la línea temporal); lo resume la frase `nota` de su grupo
 #              en _templates/docencia-cursos.ejs. Para volver a mostrarlo, se quita la línea
 #   temas      (postgrado, continua y profesorado) lista: datos | comunicacion | metodologia. Informativo: ya no se muestra
 #   desde      año de inicio (número)

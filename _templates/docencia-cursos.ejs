@@ -1,33 +1,40 @@
 <%
 // Cursos de Docencia: entradas de docencia.yml con bloque profesorado, continua o postgrado.
-// Un acordeón cerrado por público (lista `grupos`). Los cursos con `breve: true` no se listan: los resume la frase `nota` del grupo.
+// Acordeones cerrados (lista `grupos`), con una o varias partes. Los cursos con `breve: true` no se listan: los resume la frase `nota` de su parte.
 const HOY = new Date().getFullYear();
 const slug = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 const actual = (i) => !i.hasta || Number(i.hasta) > HOY;
 const fin = (i) => i.hasta ? Number(i.hasta) : 9999;
 const orden = (a, b) => (actual(b) - actual(a)) || (fin(b) - fin(a)) || (Number(b.desde) - Number(a.desde));
+const de = (b) => items.filter(i => i.bloque === b && !i.breve).sort(orden);
+// `lema`: línea pequeña de la cabecera. Sin recuentos: la lista es una selección y el número engañaría.
 const grupos = [
-  { id: 'profesorado', title: 'Formación del profesorado', intro: 'Cursos y talleres para profesorado universitario y, a través de los CEFIRE, de Secundaria y otros niveles.', nota: 'Entre 2006 y 2018 di además talleres cortos para la UMH y los CEFIRE de Elche, Orihuela y Alicante, casi todos sobre herramientas web para enseñar y orientar.' },
-  { id: 'continua', title: 'Formación continua', intro: '', nota: 'También di dos cursos de herramientas web para el personal de administración de la UMH (2011 y 2016).' },
-  { id: 'postgrado', title: 'Máster y doctorado', intro: '', nota: 'De 2010 a 2020 tutoricé además las prácticas del Máster de Formación del Profesorado.' }
-].map(g => ({ ...g, xs: items.filter(i => i.bloque === g.id && !i.breve).sort(orden) }));
+  { id: 'profesorado', title: 'Formación del profesorado y formación continua', lema: 'Innovación docente, metodologías activas, IA y estadística · desde 2006', partes: [
+    { t: 'Para profesorado', xs: de('profesorado'), nota: 'Y más: entre 2006 y 2018, también talleres cortos para la UMH y los CEFIRE de Elche, Orihuela y Alicante, casi todos sobre herramientas web para enseñar y orientar.' },
+    { t: 'Para otros públicos', id: 'continua', xs: de('continua'), nota: 'Y más: cursos de herramientas web para el personal de administración de la UMH.' }
+  ] },
+  { id: 'postgrado', title: 'Máster y doctorado', lema: 'Estadística, comunicación científica y tecnologías · desde 2010', partes: [
+    { xs: de('postgrado'), nota: 'Y más: de 2010 a 2020 tutoricé las prácticas del Máster de Formación del Profesorado.' }
+  ] }
+];
 const nivel = (i) => i.bloque !== 'postgrado' ? '' : (/doctorado/i.test(i.detalle || '') ? 'Doctorado' : 'Máster');
 const anios = (i) => i.anios || (i.hasta ? (Number(i.hasta) === Number(i.desde) ? String(i.desde) : i.desde + '–' + i.hasta) : 'Desde ' + i.desde);
-const periodo = (xs) => Math.min(...xs.map(i => Number(i.desde))) + '–' + (xs.some(actual) ? 'hoy' : Math.max(...xs.map(i => Number(i.hasta))));
 %>
 <div class="cursos-temas" id="cursos">
-<% for (const g of grupos) { if (!g.xs.length) continue; %>
+<% for (const g of grupos) { %>
 <details class="acordeon curso-grupo d-<%= g.id %>" id="<%= g.id %>">
-<summary><span class="inv-sum"><span><%= g.title %></span><span class="inv-resumen"><%= g.xs.length %> cursos · <%= periodo(g.xs) %></span></span></summary>
-<% if (g.intro) { %><p class="grupo-intro"><%= g.intro %></p><% } %>
-<% for (const i of g.xs) { %>
+<summary><span class="inv-sum"><span><%= g.title %></span><span class="inv-resumen"><%= g.lema %></span></span></summary>
+<% for (const p of g.partes) { %>
+<% if (p.t) { %><h3<% if (p.id) { %> id="<%= p.id %>"<% } %>><%= p.t %></h3><% } %>
+<% for (const i of p.xs) { %>
 <div class="asig curso-fila" id="<%= i.id || ('doc-' + i.desde + '-' + slug(i.title)) %>">
 <p><span class="anio"><%= anios(i) %></span> <% if (actual(i)) { %><span class="tag t-activo">En curso</span> <% } %><% if (nivel(i)) { %><span class="tag tag-outline"><%= nivel(i) %></span> <% } %><strong><%= i.title %></strong><% if (i.detalle) { %>. <%= i.detalle %><% } %>.<% for (const e of (i.enlaces || []).filter(e => e.url)) { %> · <a href="<%- e.url %>"><%= e.texto %></a><% } %></p>
 <% if (i.cursos && i.cursos.length) { %><ul class="detalle"><% for (const c of i.cursos) { %><li><%= c.anio %> · <%= c.title %><% if (c.horas) { %> (<%= c.horas %>)<% } %></li><% } %></ul><% } %>
-<% if (i.ediciones && i.ediciones.length) { %><details class="cursos-ediciones"><summary>Ver las <%= i.ediciones.length %> ediciones</summary><ul class="detalle"><% for (const e of i.ediciones) { %><li><%= e.anio %> · <%= e.programa %>, <%- e.universidad %></li><% } %></ul></details><% } %>
+<% if (i.ediciones && i.ediciones.length) { %><details class="cursos-ediciones"><summary>Ver las ediciones</summary><ul class="detalle"><% for (const e of i.ediciones) { %><li><%= e.anio %> · <%= e.programa %>, <%- e.universidad %></li><% } %></ul></details><% } %>
 </div>
 <% } %>
-<% if (g.nota) { %><p class="grupo-intro"><%= g.nota %></p><% } %>
+<% if (p.nota) { %><p class="grupo-intro"><%= p.nota %></p><% } %>
+<% } %>
 </details>
 <% } %>
 </div>

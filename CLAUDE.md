@@ -17,7 +17,7 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 | `blog/posts/AAAA-MM-DD-slug/index.qmd` | Entradas del Blog; imágenes en la misma carpeta |
 | `investigacion/index.qmd` | Perfil investigador: línea temporal, líneas de trabajo, publicaciones y entradas del blog relacionadas |
 | `investigacion/investigacion.yml` | Líneas, etapas profesionales, publicaciones y tesis (los proyectos salen de `proyectos/proyectos.yml`) |
-| `docencia/index.qmd` | Docencia (solo clases): «Este curso» (tarjetas), «De un vistazo» (línea temporal compacta, siempre visible) y «Con más detalle» (acordeones cerrados: profesorado, continua, máster y doctorado, grado y licenciaturas por titulación, y TFG). Se aligeró en dic. 2026 a petición de Asun: la página cuenta lo justo y el resto está en su CV. No volver a listar talleres cortos, asignatura por asignatura ni TFM |
+| `docencia/index.qmd` | Docencia (solo clases): «Este curso» (tarjetas), «De un vistazo» (línea temporal compacta, siempre visible) y «Con más detalle» (acordeones cerrados: formación del profesorado y continua, máster y doctorado, grado y licenciaturas por titulación, y TFG). Se aligeró en dic. 2026 a petición de Asun: la página cuenta lo justo y el resto está en su CV. No volver a listar talleres cortos, asignatura por asignatura ni TFM. **Sin recuentos** de cursos, titulaciones o trabajos: la lista es una selección y el número engañaría |
 | `docencia/docencia.yml` | Asignaturas, cursos y trabajos dirigidos (una entrada por cada uno) |
 | `sobre-mi/` | Página fija (contacto y perfiles) |
 | `404.qmd` | Página de «no encontrada» |
@@ -44,7 +44,7 @@ Web personal de Asun M. Mayoral (Estadística e Investigación Operativa, UMH), 
 6. Las tres entradas con `date` más reciente aparecen en la portada.
 
 ### Cursos Unidigital-Prodigital
-- Entrada del blog: `blog/posts/2026-11-07-cursos-unidigital-prodigital/` (un acordeón por curso, fichas de módulo con PDF, vídeo, cuestionario, infografía y ficha en RediUMH, y buscador).
+- Entrada del blog: `blog/posts/2023-10-01-cursos-unidigital-prodigital/` (un acordeón por curso, fichas de módulo con PDF, vídeo, cuestionario, infografía y ficha en RediUMH, y buscador).
 - Los datos salen de la hoja de cálculo del proyecto, guardada en `fuentes/CURSOS_Y_RECURSOS.xlsx` (excluida de git porque tiene columnas internas).
 - Tras cambiar la hoja: `python scripts/prodigital_desde_excel.py`. Los resúmenes de las tarjetas están en el diccionario `RESUMENES` del script. Regenera `cursos.yml` de la entrada y `recursos/recursos-prodigital.yml` (las 7 fichas del catálogo). No se editan a mano.
 - Se enlaza desde Recursos (buscador: `?q=Unidigital-Prodigital`), Docencia › «Cursos en abierto» y el proyecto Unidigital-Prodigital. Las páginas de colección por curso de RediUMH ya no existen (dic. 2026): solo se enlazan las fichas de los módulos.
@@ -82,16 +82,16 @@ La página `investigacion/index.qmd` no se edita para añadir contenido: se gene
 
 ### Docencia
 La página `docencia/index.qmd` no se edita para añadir contenido: se genera con las plantillas `_templates/docencia-*.ejs`.
-- **Lo breve**: `breve: true` en `docencia.yml` quita un curso de la lista y de la línea temporal sin borrarlo; lo resume la frase `nota` de su grupo en `_templates/docencia-cursos.ejs`. Para recuperarlo, se quita esa línea y se revisa la frase. El campo `temas` sigue en los datos, pero ya no se muestra. La titulación de grado y licenciatura se toma del `detalle` (hasta el primer punto o coma) y agrupa sola.
+- **Lo breve**: `breve: true` en `docencia.yml` quita un curso de la lista, pero no de la línea temporal (su barra abre el acordeón de su grupo); lo resume la frase `nota` («Y más: …») de su parte en `_templates/docencia-cursos.ejs`. Para recuperarlo, se quita esa línea y se revisa la frase. El campo `temas` sigue en los datos, pero ya no se muestra. La titulación de grado y licenciatura se toma del `detalle` (hasta el primer punto o coma) y agrupa sola.
 - Grado, licenciaturas y másteres de la UMH están confirmados por Asun con el CVN de docencia (nov. 2026); no se añaden asignaturas UMH que no estén ahí sin preguntar.
-- **TFG y TFM dirigidos**: la fuente es `fuentes/TFG_TFM_dirigidos.xlsx` (excluida de git: tiene notas). Pestañas TFG y TFM; las columnas «Título (web)» y «Estudiante (web)» son lo que se publica. Tras cambiar la hoja: `python3 scripts/trabajos_desde_excel.py`, que regenera `docencia/trabajos.yml` (no se edita a mano). En la página se ven los TFG (título, estudiante, curso y codirección) y, de los TFM, solo el total. Nunca se publican notas.
+- **TFG y TFM dirigidos**: la fuente es `fuentes/TFG_TFM_dirigidos.xlsx` (excluida de git: tiene notas). Pestañas TFG y TFM; las columnas «Título (web)» y «Estudiante (web)» son lo que se publica. Tras cambiar la hoja: `python3 scripts/trabajos_desde_excel.py`, que regenera `docencia/trabajos.yml` (no se edita a mano). En la página se ven los TFG (título, estudiante, curso y codirección) y los TFM solo se mencionan. Nunca se publican notas.
 - **Tesis doctorales dirigidas**: no van en Docencia, sino en `investigacion/investigacion.yml` (`clase: tesis`, `autores: "Nombre (tesis dirigida)"`); el acordeón de TFG enlaza a Investigación.
 - **Asignatura o curso nuevo**: una entrada en `docencia/docencia.yml` (los campos están descritos al principio del fichero): `title`, `bloque` (grado | licenciatura | postgrado | continua | profesorado | direccion), `desde`, `hasta`, `detalle`, `enlaces`.
 - Sin `hasta` (o con `hasta` posterior al año actual) la entrada está **en curso**: barra de tono fuerte en la línea temporal y etiqueta «En curso». Cuando deja de impartirse, se añade `hasta`.
 - `tarjeta: true` la muestra además en «Este curso» (no la marca como actual: eso depende solo de `hasta`). La tarjeta pone arriba la titulación (el `detalle` hasta el primer punto) y debajo el resto; el título enlaza a `path` o, si no hay, al primer enlace.
 - Formato homogéneo de `detalle`: «Titulación o entidad. Resto (horas, papel…)», sin punto final. Sin códigos de asignatura ni curso.
 - La docencia oficial en la UMH se ajusta al CVN de docencia. Lo retirado y la versión anterior de lo corregido están en `docencia/docencia-retiradas.yml`, que ninguna página lee. La formación fuera de la UMH y en títulos propios no se contrasta con el CVN.
-- Del Máster de Formación del Profesorado se muestra «TICs para la docencia y el aprendizaje» (impartida); la tutorización del Practicum y el total de TFM, en una frase. La coordinación de seminarios no se publica (dic. 2026).
+- Del Máster de Formación del Profesorado se muestra «TICs para la docencia y el aprendizaje» (impartida); la tutorización del Practicum y los TFM, en una frase. La coordinación de seminarios no se publica (dic. 2026).
 - `docencia/docencia-cvn.yml` es la docencia tal como figura en el CVN de docencia UMH, con el mismo esquema más `en_web` y `cvn` (datos de ayuda). Sirve para revisar; ninguna página lo lee. Se regenera con `scripts/cvn_docencia.py` (instrucciones al principio del script).
 - Un programa que agrupa varios cursos (IA4legos) lleva `cursos` (lista de `anio`, `title`, `horas`).
 - Un curso con varias ediciones lleva `ediciones` (lista de `anio`, `programa`, `universidad`) y sale con su lista desplegable.
