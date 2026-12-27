@@ -72,7 +72,7 @@ Los preparamos en equipo en [Unidigital UMH](../mas-alla-del-aula/index.qmd#mate
 
 Las clases que he dado desde 1997. Pulsa en cada apartado para desplegarlo.
 
-<details class="acordeon" id="linea-temporal">
+<details class="acordeon d-innovacion" id="linea-temporal">
 <summary>Línea temporal</summary>
 
 Cada barra es una asignatura o un curso, colocada en los años en que la he impartido; las de tono fuerte siguen en marcha. Al pulsar en una barra se abre su ficha.

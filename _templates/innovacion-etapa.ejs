@@ -13,7 +13,9 @@ const grupos = [
 <h3><%= g.title %></h3>
 <% for (const i of g.xs) { %>
 <div class="asig">
-<p><% if (i.anios) { %><span class="anio"><%= i.anios %></span> <% } %><strong><%= i.title %></strong>. <%= i.texto %><% for (const e of (i.enlaces || [])) { %> · <a href="<%- e.url %>"><%= e.texto %></a><% } %></p>
+<p><% if (i.anios) { %><span class="anio"><%= i.anios %></span> <% } %><strong><% if (i.path) { %><a href="<%- i.path %>"><%= i.title %></a><% } else { %><%= i.title %><% } %></strong>. <%= i.texto %><% if (!i.detalle) for (const e of (i.enlaces || [])) { %> · <a href="<%- e.url %>"><%= e.texto %></a><% } %></p>
+<% if (i.detalle) { %><ul class="detalle"><% for (const d of i.detalle) { %><li><%= d %></li><% } %></ul>
+<% if (i.enlaces) { %><p class="pie"><%= i.enlaces.map(e => `<a href="${e.url}">${e.texto}</a>`).join(' · ') %></p><% } %><% } %>
 </div>
 <% } %>
 <% } %>

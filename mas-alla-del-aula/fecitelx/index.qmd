@@ -1,6 +1,6 @@
 ---
 title: "FeCiTElx, Feria de Ciencia y Tecnología en Elche"
-description: "Cuatro ediciones, de 2015 a 2018, de la feria con la que la UMH sacó la ciencia y la tecnología a la calle. Aquí están los folletos, programas y demás documentos de cada una."
+description: "Cuatro ediciones, de 2015 a 2018, de la feria con la que la UMH sacó la ciencia y la tecnología a la calle. Aquí están los folletos, programas, vídeos y demás documentos de cada una."
 image: fecitelx2018_banner.png
 aliases:
   - /divulgacion/fecitelx/
@@ -36,6 +36,10 @@ En el auditorio hubo espectáculos infantiles de ciencia y magia, la charla de C
 [Bases de Cuenta Alu](fecitelx2018_cuenta_alu.pdf){.perfil}
 [Bases del concurso de monólogos](fecitelx2018_concurso_monologos.pdf){.perfil}
 
+**Vídeos**
+
+[Reportaje de UMH TV](https://www.youtube.com/watch?v=D24PHX3X-8g){.perfil}
+
 En el blog: [FeCiTElx, Feria de Ciencia y Tecnología en Elche](../../blog/posts/2018-05-23-fecitelx-feria-de-ciencia-y-tecnologia-en-elche/index.qmd) · [Jornada de Puertas Abiertas en la UMH 2018](../../blog/posts/2018-03-05-jornada-de-puertas-abiertas-en-la-umh-2018/index.qmd)
 :::
 :::
@@ -60,6 +64,12 @@ La organizaron el Vicerrectorado de Investigación e Innovación, la Facultad de
 [Cartel](fecitelx2017_cartel.png){.perfil}
 [Nota de prensa](fecitelx2017_nota_prensa.pdf){.perfil}
 
+**Vídeos**
+
+[Reportaje de UMH TV](https://www.youtube.com/watch?v=oXqOf9d6qHQ){.perfil}
+[Jornada de Puertas Abiertas](https://www.youtube.com/watch?v=7cuKRQT-KqE){.perfil}
+[Proyecta Tú](https://www.youtube.com/playlist?list=PLClKgnzRFYe5-VpDPMWkeUBoTQv2xDAos){.perfil}
+
 En el blog: [Jornada de Puertas Abiertas en Elche y FeCiTElx2017](../../blog/posts/2017-05-21-jornada-de-puertas-abiertas-en-elche-y-fecitelx2017/index.qmd) · [en Informativos UMH](../../blog/posts/2017-05-19-fecitelx2017-en-informativos-umh-con-asun-martinez-y-pedro-robles/index.qmd) · [en Radio en Ruta UMH](../../blog/posts/2017-04-29-fecitelx2017-en-radio-en-ruta-umh/index.qmd)
 :::
 :::
@@ -79,6 +89,12 @@ Repartió sus actividades en diez días: la jornada Tots fem Ciència i Tecnolog
 **Documentos**
 
 [Folleto con el programa](fecitelx2016_folleto.pdf){.perfil}
+
+**Vídeos**
+
+[Reportaje de UMH TV](https://www.youtube.com/watch?v=4uBjBW3UsyY){.perfil}
+[Actividades de la feria](https://www.youtube.com/playlist?list=PLClKgnzRFYe6ZzbJzKp4QllQMHHnnohOY){.perfil}
+[Proyecta Tú](https://www.youtube.com/playlist?list=PLClKgnzRFYe5QCLWrTQV1KmDzSabVKYkB){.perfil}
 
 En el blog: [en Radio en Ruta UMH](../../blog/posts/2016-04-29-fecitelx2016-en-radio-en-ruta-umh/index.qmd) · [en Magacín Buenos Días UMH](../../blog/posts/2016-04-21-fecitelx2016-en-magacin-buenos-dias-umh/index.qmd)
 :::
@@ -102,6 +118,12 @@ La edición contó con financiación de la FECYT, dentro de sus ayudas para el p
 
 [Memoria de resultados](fecitelx2015_memoria.pdf){.perfil}
 [Presentación del proyecto](fecitelx2015_anuncio.pdf){.perfil}
+
+**Vídeos**
+
+[Reportaje de UMH TV](https://www.youtube.com/watch?v=pCW8vInLvJo){.perfil}
+[Actividades de la feria](https://www.youtube.com/playlist?list=PLClKgnzRFYe7v-jRdbazE3dEYyHg3tATm){.perfil}
+[Proyecta Tú](https://www.youtube.com/playlist?list=PLClKgnzRFYe4wr28gMeoJqvII7gn_yFQG){.perfil}
 
 En el blog: [en Programa CIO](../../blog/posts/2015-05-12-fecitelx2015-en-programa-cio/index.qmd) · [en Magacín Buenos Días UMH](../../blog/posts/2015-05-07-fecitelx2015-en-magacin-buenos-dias-umh/index.qmd) · [en InformativosUMH](../../blog/posts/2015-03-31-fecitelx2015-en-informativosumh/index.qmd)
 :::

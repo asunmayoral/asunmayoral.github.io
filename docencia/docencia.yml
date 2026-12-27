@@ -293,6 +293,7 @@
 
 # =================== Formación continua ===================
 - title: "Programa formativo IA4legos"
+  id: ia4legos
   bloque: continua
   temas: [datos]
   desde: 2023
@@ -427,23 +428,26 @@
   enlaces:
     - {texto: "descripción y diapositivas", url: "/recursos/bayes-pdi-2006/index.html"}
 
-- title: "Dirección académica del Experto Universitario en Innovación Tecnológica en Educación"
+- title: "iteUMH, Experto Universitario en Innovación Tecnológica en Educación"
+  id: iteumh
   bloque: profesorado
-  temas: [metodologia]
+  temas: [metodologia, comunicacion]
   desde: 2014
   hasta: 2019
-  corto: "Dirección del Experto en Innovación Tecnológica"
-  detalle: "Título propio de la UMH para la formación del profesorado. Cinco ediciones"
+  corto: "iteUMH, Experto en Innovación Tecnológica"
+  detalle: "Título propio del plan de formación del profesorado de la UMH: diez módulos, 200 h y cinco ediciones. Lo dirigí e impartí el módulo 5, «Recursos web de información». En 2017 hubo una edición especial para alumnado y titulados del Máster de Profesorado"
   enlaces:
     - {texto: "web del título", url: "https://iteumh.umh.es/presentacion/"}
+    - {texto: "vídeos de los módulos", url: "https://www.youtube.com/playlist?list=PLClKgnzRFYe4AeUPDdS1e9cCNnFJQGnUz"}
+    - {texto: "módulo 1, un recorrido por la innovación docente con Jordi Adell y Linda Castañeda (2014)", url: "https://www.youtube.com/watch?v=eyrq2C6E2EI"}
+    - {texto: "módulo 1 (2015)", url: "https://www.youtube.com/watch?v=orKEGjsxXjA"}
+    - {texto: "una sesión de 2017, en el blog", url: "/blog/posts/2017-03-31-innovacion-educativa-en-el-siglo-xxi/index.html"}
 
-- title: "Recursos web de información"
-  bloque: profesorado
-  temas: [comunicacion]
-  desde: 2014
-  hasta: 2017
-  corto: "Recursos web de información"
-  detalle: "Experto Universitario en Innovación Tecnológica en Educación, formación del profesorado de la UMH. Módulo 5"
-  enlaces:
-    - {texto: "web del título", url: "https://iteumh.umh.es/presentacion/"}
-    - {texto: "vídeos", url: "https://www.youtube.com/playlist?list=PLClKgnzRFYe4AeUPDdS1e9cCNnFJQGnUz"}
+- title: "VENTE, VEraNo esTadístico en Elche. Análisis espacio-temporal de problemas epidemiológicos y medioambientales: un enfoque bayesiano"
+  id: vente
+  bloque: continua
+  temas: [datos]
+  desde: 2007
+  hasta: 2007
+  corto: "VENTE (Estadística Bayesiana)"
+  detalle: "Curso de verano de la UMH, dos ediciones, 6 h de docencia en cada una. Lo organizamos e impartimos con J. Morales (UMH), A. López-Quílez y D. Conesa (UV), M. A. Martínez-Beneito (Generalitat Valenciana) y G. García-Donato (UCLM). Ayuda de la Conselleria de Empresa, Universidad y Ciencia, AE07/028, IP: A. M. Mayoral"

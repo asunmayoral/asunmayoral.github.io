@@ -3,27 +3,38 @@
 // Lo que tiene `estado: Activo` no se repite aquí: sale arriba, en «En marcha» (innovacion-marcha.ejs).
 const slug = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 const pro = (c) => items.filter(i => i.categoria === c && i.estado !== 'Activo').sort((a, b) => Number(b.orden) - Number(a.orden));
+const enlace = (u, t) => u ? `<a href="${u}">${t || 'Más información'}</a>` : '';
+const ficha = (i) => `<div class="asig" id="pro-${slug(i.title)}">`
+  + (i.logo ? `<img class="logo-asig" src="${i.logo}" alt="Logotipo de ${i.title}">` : '')
+  + `<p><span class="anio">${i.anios}</span> <strong>${i.path ? enlace(i.path, i.title) : i.title}</strong>. ${i.description}</p>`
+  + (i.detalle && i.detalle.length ? `<ul class="detalle">${i.detalle.map(d => `<li>${d}</li>`).join('')}</ul>` : '')
+  + (i.rol || i.papel || i.financiacion || i.mas ? `<p class="pie">${[i.rol ? `<strong>${i.rol}</strong>` : '', i.papel, i.financiacion, enlace(i.mas, i.mas_texto), enlace(i.mas2, i.mas2_texto), enlace(i.mas3, i.mas3_texto)].filter(Boolean).join(' · ')}</p>` : '')
+  + '</div>';
+// Cada bloque tiene una lista de fichas (`xs`) o varias `partes`, cada una con su título, introducción y fichas.
 const bloques = [
-  { id: 'eventos', title: 'Concursos, ferias y jornadas', abierto: true, xs: pro('Divulgación') },
+  // Hoy no hay ninguno: las jornadas y ferias están en el bloque 2007–2019. Solo sale si termina un proyecto de Divulgación.
+  { id: 'eventos', title: 'Concursos y ferias', xs: pro('Divulgación') },
   { id: 'innovacion', title: 'Proyectos de innovación docente', xs: pro('Innovación docente'),
     nota: 'Algunos de estos proyectos dieron lugar a publicaciones: están en la línea «Educación, innovación y espacios educativos» de <a href="../investigacion/index.html#linea-educacion">Investigación</a>.' },
-  { id: 'materiales', title: 'Alfabetización digital e IA', xs: pro('Materiales formativos'),
-    intro: 'Materiales formativos en abierto, creados en equipo dentro de <a href="https://unidigital.umh.es/">UNIDIGITAL-UMH</a>, el desarrollo en la UMH, entre enero de 2021 y diciembre de 2022, del Plan UniDigital para la modernización y digitalización del sistema universitario español. Los recursos se presentaron en 2023. Fui la responsable en la UMH de Prodigital y colaboré en IASAC y Simustat. Coordinador general en la UMH: Federico Botella Beviá.',
-    creditos: 'Financiado por la Unión Europea, NextGenerationEU, a través del Ministerio de Universidades y del Plan de Recuperación, Transformación y Resiliencia (<a href="https://www.boe.es/eli/es/rd/2021/07/27/641">Real Decreto 641/2021, de 27 de julio</a>).' }
+  { id: 'materiales', title: 'Alfabetización digital e IA', partes: [
+    { t: 'Programas formativos en IA y ciencia de datos', xs: pro('Programas formativos') },
+    { t: 'Materiales en abierto: UNIDIGITAL-UMH', xs: pro('Materiales formativos'),
+      intro: 'Materiales formativos en abierto, creados en equipo dentro de <a href="https://unidigital.umh.es/">UNIDIGITAL-UMH</a>, el desarrollo en la UMH, entre enero de 2021 y diciembre de 2022, del Plan UniDigital para la modernización y digitalización del sistema universitario español. Los recursos se presentaron en 2023. Fui la responsable en la UMH de Prodigital y colaboré en IASAC y Simustat. Coordinador general en la UMH: Federico Botella Beviá.',
+      creditos: 'Financiado por la Unión Europea, NextGenerationEU, a través del Ministerio de Universidades y del Plan de Recuperación, Transformación y Resiliencia (<a href="https://www.boe.es/eli/es/rd/2021/07/27/641">Real Decreto 641/2021, de 27 de julio</a>).' },
+    { t: 'Un libro', xs: [], intro: '<a href="https://editorial.umh.es/2019/12/16/tics-para-la-docencia-y-el-aprendizaje/">TICs para la docencia y el aprendizaje</a> (Editorial UMH, 2019), sobre herramientas digitales para dar clase. Lo escribí con J. Morales, J. Aparicio, L. Ortiz y M. Quesada, y surgió de las clases en el Máster de Formación del Profesorado: <a href="/files/libros/tics-docencia-aprendizaje.pdf">copia en PDF</a>.' }
+  ] }
 ];
 %>
-<% for (const b of bloques) { if (!b.xs.length) continue; %>
+<% for (const b of bloques) { const partes = b.partes || [b]; if (!partes.some(p => p.xs.length)) continue; %>
 <details class="acordeon proyectos m-<%= b.id %>" id="<%= b.id %>"<%= b.abierto ? ' open' : '' %>>
 <summary><%= b.title %></summary>
-<% if (b.intro) { %><p><%= b.intro %></p><% } %>
-<% if (b.creditos) { %><p class="creditos"><%= b.creditos %></p><% } %>
-<% for (const item of b.xs) { %>
-<div class="asig" id="pro-<%= slug(item.title) %>">
-<p><span class="anio"><%= item.anios %></span> <strong><% if (item.path) { %><a href="<%- item.path %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></strong>. <%= item.description %></p>
-<% if (item.detalle && item.detalle.length) { %><ul class="detalle"><% for (const d of item.detalle) { %><li><%= d %></li><% } %></ul><% } %>
-<% if (item.rol || item.papel || item.financiacion || item.mas) { %><p class="pie"><%= [item.rol ? `<strong>${item.rol}</strong>` : '', item.papel, item.financiacion, item.mas ? `<a href="${item.mas}">${item.mas_texto || 'Más información'}</a>` : '', item.mas2 ? `<a href="${item.mas2}">${item.mas2_texto || 'Más información'}</a>` : '', item.mas3 ? `<a href="${item.mas3}">${item.mas3_texto || 'Más información'}</a>` : ''].filter(Boolean).join(' · ') %></p><% } %>
-</div>
+<% for (const p of partes) { %>
+<% if (p.t) { %><h3><%= p.t %></h3><% } %>
+<% if (p.intro) { %><p><%= p.intro %></p><% } %>
+<% if (p.creditos) { %><p class="creditos"><%= p.creditos %></p><% } %>
+<% for (const item of p.xs) { %><%= ficha(item) %>
 <% } %>
-<% if (b.nota) { %><p><%= b.nota %></p><% } %>
+<% if (p.nota) { %><p><%= p.nota %></p><% } %>
+<% } %>
 </details>
 <% } %>

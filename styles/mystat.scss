@@ -335,7 +335,9 @@ details.acordeon.inv-linea > summary:focus-visible { outline-color: var(--p); }
 .dl-b.actual:hover, .dl-b.actual:focus-visible { color: #fff; }
 .tl-leyenda .k-b { width: 26px; height: 12px; border-radius: 3px; background: #EBD9CF; }
 .tl-leyenda .k-b.actual { background: $tinta; }
-details.acordeon[class*="d-"][open] > summary { background: var(--c); }
+// La cabecera se ve en color también con el bloque cerrado
+details.acordeon[class*="d-"] > summary { background: var(--c); border-radius: .7rem; }
+details.acordeon[class*="d-"][open] > summary { background: var(--c); border-radius: .7rem .7rem 0 0; }
 details.acordeon[class*="d-"] > summary::after { color: var(--p); }
 details.acordeon[class*="d-"] .asig .anio { color: var(--p); }
 details.acordeon[class*="d-"] { scroll-margin-top: 5rem; }
@@ -472,4 +474,7 @@ details.acordeon.proyectos[class*="m-"] > summary::after { color: var(--p); }
 details.acordeon.proyectos[class*="m-"] > summary:focus-visible { outline-color: var(--p); }
 details.acordeon.proyectos[class*="m-"] .asig .anio { color: var(--p); }
 details.acordeon.proyectos[class*="m-"] { scroll-margin-top: 5rem; }
+.asig .logo-asig { float: right; width: 130px; height: auto; margin: .2rem 0 .6rem 1.4rem; border: 1px solid $linea; border-radius: .5rem; }
+.asig:has(.logo-asig)::after { content: ""; display: block; clear: both; }
+@media (max-width: 700px) { .asig .logo-asig { width: 90px; } }
 details.acordeon p.creditos { font-size: .9rem; color: $gris; }

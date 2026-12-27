@@ -3,6 +3,8 @@ title: "Más allá del aula"
 aliases:
   - /divulgacion/
   - /innovacion/
+  - /2019/07/23/programa-osmosis-umh-para-la-innovacion-educativa/
+  - /blog/posts/2019-07-23-programa-osmosis-umh-para-la-innovacion-educativa/
 description: "Divulgación, innovación docente y materiales en abierto: concursos, ferias, jornadas y proyectos hechos en equipo."
 listing:
   - id: inno-marcha

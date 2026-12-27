@@ -30,7 +30,7 @@
   orden: 3
   activa: true
   title: "Salud y epidemiología"
-  description: "Estadística con datos clínicos y epidemiológicos: hospitalizaciones de personas con VIH, incidencia de la COVID-19, meta-análisis en cardiología y asistencia estadística a los másteres de la Fundación Casa del Corazón."
+  description: "Estadística con datos clínicos y epidemiológicos: hospitalizaciones de personas con VIH, incidencia de la COVID-19 y meta-análisis en cardiología."
 
 - clase: linea
   id: educacion
